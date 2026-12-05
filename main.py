@@ -20,8 +20,8 @@ def main():
     print(f"Found {len(events)} events (Screenings, Conversations & Book Signings)")
 
     if not events:
-        print("Warning: No events found. Feed files will not be updated.", file=sys.stderr)
-        return
+        print("Error: No events found. Feed files will not be updated.", file=sys.stderr)
+        sys.exit(1)
 
     print(f"Generating RSS feed: {rss_path}")
     generate_rss(events, rss_path)

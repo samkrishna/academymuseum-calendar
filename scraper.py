@@ -54,6 +54,31 @@ def extract_events_json(html):
         data = json.loads(script.string)
         return data.get("props", {}).get("pageProps", {}).get("cfProgramsKeyedByTkId", {})
 
+    # Next.js App Router: data is streamed via self.__next_f.push([1, "<chunk>"])
+    # calls. Reassemble the chunks into the RSC payload and decode the object.
+    chunks = []
+    for script in soup.find_all("script"):
+        text = script.string or ""
+        if "self.__next_f.push" not in text:
+            continue
+        for match in re.finditer(r"self\.__next_f\.push\((\[.*\])\)", text, re.DOTALL):
+            try:
+                arr = json.loads(match.group(1))
+            except json.JSONDecodeError:
+                continue
+            if len(arr) > 1 and isinstance(arr[1], str):
+                chunks.append(arr[1])
+    payload = "".join(chunks)
+    key = '"cfProgramsKeyedByTkId":'
+    idx = payload.find(key)
+    if idx != -1:
+        try:
+            obj, _ = json.JSONDecoder().raw_decode(payload, idx + len(key))
+            if isinstance(obj, dict):
+                return obj
+        except json.JSONDecodeError:
+            pass
+
     # Fallback: look for cfProgramsKeyedByTkId in any script tag
     for script in soup.find_all("script"):
         if script.string and "cfProgramsKeyedByTkId" in (script.string or ""):
