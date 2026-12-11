@@ -7,37 +7,11 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:07:25 +0000</lastBuildDate>
-    <item>
-      <title>The Jungle Book — Dec 9</title>
-      <link>https://www.academymuseum.org/en/programs/detail/the-jungle-book-01a19da6-dae4-65cb-9d90-dd68292d6b2f</link>
-      <description>Selected by the Animation Branch
-In person: 2026 Governors Award honoree Floyd Norman and Academy Governors Bonnie Arnold, Jinko Gotoh, and Marlon West
-
-Wednesday, December 9, 2026 at 7:30 pm
-
-Location: Academy Museum of Motion Pictures
-
-Runtime: 1h 18m
-
-1967 | 78 min. | USA | Color | English | Rated G | DCP 
-DIRECTED BY: Wolfgang Reitherman 
-PRODUCED BY: Walt Disney 
-WRITTEN BY: Larry Clemmons, Ralph Wright, Kenneth Anderson, Vance Gerry 
-WITH: Phil Harris, Sebastian Cabot, Louis Prima, George Sanders
-
-Type: Screenings
-
-This charming musical adaptation of Rudyard Kipling’s 1894 classic was the final animated film personally produced by Walt Disney. Bruce Reitherman (the son of the film’s director, Disney veteran Wolfgang Reitherman), voices Kipling’s feral young hero, Mowgli, who lives a carefree life in the jungle with animal friends Bagheera the panther (Sebastian Cabot) and Baloo the sloth bear (Phil Harris). Terry Gilkyson’s original song “The Bare Necessities” received an Oscar nomination, and the other memorable songs (composed by the Mary Poppins team of Richard M. and Robert B. Sherman) include “I Wanna Be Like You.”</description>
-      <guid isPermaLink="false">01a19da6-dae4-65cb-9d90-dd68292d6b2f</guid>
-      <category>Screenings</category>
-      <enclosure url="https://images.ctfassets.net/m3qyzuwrf176/523uNyJ0ZZdhQAHqOstgFJ/75d493d0b85abd0c9919236dc6730fda/SELECT_Dec9_JUNGLE_BOOK_BranchSelects1MHL.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 19:30:00 -0800</pubDate>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 01:10:06 +0000</lastBuildDate>
     <item>
       <title>Nosferatu: A Symphony of Horror — Dec 10</title>
       <link>https://www.academymuseum.org/en/programs/detail/nosferatu-a-symphony-of-horror-01a19dc3-9d31-01c6-c3fa-e371c41f6e22</link>
-      <description>Thursday, December 10, 2026 at 2:30 pm
+      <description>Thursday, December 10, 2026
 
 Location: Academy Museum of Motion Pictures
 
@@ -55,7 +29,7 @@ In the Carpathian Mountains of Transylvania lies a remote castle belonging to th
       <guid isPermaLink="false">01a19dc3-9d31-01c6-c3fa-e371c41f6e22</guid>
       <category>Screenings</category>
       <enclosure url="https://images.ctfassets.net/m3qyzuwrf176/1ZHqsC0UJPjbzFqr0j3lse/e7999ff5a80b0598cfa63a50f5312f49/SELECT_2_Dec10_NOSFERATU_EarlyHorror9MHL.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 10 Dec 2026 14:30:00 -0800</pubDate>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 -0800</pubDate>
     </item>
     <item>
       <title>Nadja in 4K with Michael Almereyda — Dec 10</title>
@@ -156,7 +130,9 @@ The making of Pakeezah is one of Indian cinema’s most mythologized production 
     <item>
       <title>Kubo and the Two Strings with Live Orchestra — Dec 12</title>
       <link>https://www.academymuseum.org/en/programs/detail/kubo-and-the-two-strings-01a19efa-b3d0-a0db-3560-0ebf73aa8501</link>
-      <description>Saturday, December 12, 2026 at 7:30 pm
+      <description>Original score by Dario Marianelli
+
+Saturday, December 12, 2026 at 7:30 pm
 
 Location: Academy Museum of Motion Pictures
 
@@ -172,7 +148,8 @@ WITH: Charlize Theron, Art Parkinson, Ralph Fiennes, Matthew McConaughey
 Type: Screenings
 
 Kubo, a young musician and storyteller, must undertake a dangerous journey with the help of a snow monkey (voiced by Charlize Theron) and a beetle warrior (Matthew McConaughey) in this stop-motion samurai epic and directorial debut of LAIKA CEO Travis Knight. Heavily influenced by Japanese art and culture, it is one of LAIKA’s most visually ambitious productions and features the smallest and largest articulated puppets in a stop-motion film, with Little Hanzo standing at just two inches tall and the Giant Skeleton at an impressive 16 feet. Kubo and the Two Strings received nominations for Best Animated Feature Film as well as Best Visual Effects, only the second all-stop-motion film to be nominated in that category.  
-To celebrate the opening of the exhibition Hidden Worlds: The Films of LAIKA, Kubo and the Two Strings is presented with a newly arranged orchestral score featuring 60 musicians.</description>
+To celebrate the opening of the exhibition Hidden Worlds: The Films of LAIKA, Kubo and the Two Strings is presented with a newly arranged orchestral score featuring 60 musicians.
+Original score by Dario Marianelli</description>
       <guid isPermaLink="false">01a19efa-b3d0-a0db-3560-0ebf73aa8501</guid>
       <category>Screenings</category>
       <enclosure url="https://images.ctfassets.net/m3qyzuwrf176/53p8sbvRYlOMTlIlzcpFNl/dc87a450290590d2cced06f5e77ff476/Dec12_KUBO_AND_THE_TWO_STRINGS_Spotlight1MHL__1_.jpg" length="0" type="image/jpeg"/>
@@ -240,9 +217,9 @@ Monday, December 14, 2026 at 7:30 pm
 
 Location: Academy Museum of Motion Pictures
 
-Runtime: 2h 3m
+Runtime: 1h 52m
 
-1983 | 123 min | Philippines | Color | Tagalog/Filipino with English subtitles | DCP 
+1983 | 112 min | Philippines | Color | Tagalog/Filipino with English subtitles | DCP 
 DIRECTED BY: Marilou Diaz-Abaya 
 PRODUCED BY: Ben Yalung, Josie L.  Mañago 
 WRITTEN BY: Ricky Lee 
@@ -2522,6 +2499,7 @@ DIRECTED BY: Shohei Imamura 
 PRODUCED BY: Shohei Imamura, Jiro Tomoda 
 WRITTEN BY: Shohei Imamura, Koji Numata 
 WITH: Shoichi Ozawa, Sumiko Sakamoto, Ganjiro Nakamura, Chocho Miyako
+Restored in 4K in 2026 by NIKKATSU Corporation and Radiance Films
 
 Type: Screenings
 
@@ -2570,6 +2548,7 @@ PRODUCED BY: Jiro Tomoda  
 WRITTEN BY: Keiji Hasebe, Shohei Imamura  
 STORY BY: Shinji Fujiwara 
 WITH: Masumi Harukawa, Ko Nishimura, Shigeru Tsuyuguchi, Yuko Kusunoki
+Restored in 4K in 2026 by NIKKATSU Corporation and Radiance Films
 
 Type: Screenings
 
@@ -2781,6 +2760,7 @@ DIRECTED BY: Shohei Imamura 
 WRITTEN BY: Keiji Hasebe, Shohei Imamura 
 PRODUCED BY: Masanori Yamanoi 
 WITH: Rentaro Mikuni, Choichiro Kawarazaki, Kazuo Kitamura, Hideko Okiyama
+Restored in 4K in 2022 by NIKKATSU Corporation and The Japan Foundation
 
 Type: Screenings
 
