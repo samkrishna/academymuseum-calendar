@@ -25,86 +25,26 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:Nosferatu: A Symphony of Horror
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-DTSTAMP:20261211T011006Z
-UID:01a19dc3-9d31-01c6-c3fa-e371c41f6e22@academymuseum.org
-CATEGORIES:Screenings
-DESCRIPTION:Thursday\, December 10\, 2026\n\nLocation: Academy Museum of M
- otion Pictures\n\nRuntime: 1h 35m\n\n1922 | 95 min | Germany | Black-and-W
- hite (tinted) | English intertitles | Not Rated | DCP \nDIRECTED BY: F. W
- . Murnau \nPRODUCED BY: Enrico Dieckmann\, Albin Grau \nWRITTEN BY: Henr
- ik Galeen \nWITH: Max Schreck\, Alexander Granach\, Gustav von Wangenheim
- \, Greta Schröder\n\nType: Screenings\n\nIn the Carpathian Mountains of T
- ransylvania lies a remote castle belonging to the eerie Count Orlok (Max S
- chreck). Summoned by Orlok to close a deal on a house\, Thomas Hutter (Gus
- tav von Wangenheim) is soon trapped inside\, becoming prey to the nosferat
- u (vampire). When the nightwalker sets his sights on Hutter’s wife\, Ell
- en (Greta Schröder)\, Thomas must escape to save his young bride from a d
- eadly fate. Though unauthorized\, F. W. Murnau’s Nosferatu was the first
-  adaptation of Bram Stoker’s novel Dracula. The film’s haunting visual
-  style\, coupled with Max Schreck’s spine-chilling portrayal of the bloo
- dsucking Count Orlok\, set the bar for all vampire films to follow.
-LOCATION:Academy Museum of Motion Pictures
-URL:https://www.academymuseum.org/en/programs/detail/nosferatu-a-symphony-
- of-horror-01a19dc3-9d31-01c6-c3fa-e371c41f6e22
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nadja in 4K with Michael Almereyda
-DTSTART;TZID=America/Los_Angeles:20261210T193000
-DTEND;TZID=America/Los_Angeles:20261210T223000
-DTSTAMP:20261211T011006Z
-UID:01a19e0e-8fd4-cf61-bd99-d2eae52f88a1@academymuseum.org
-CATEGORIES:Screenings
-DESCRIPTION:Thursday\, December 10\, 2026 at 7:30 pm\n\nLocation: Academy 
- Museum of Motion Pictures\n\nRuntime: 1h 33m\n\n1994 | 93 min | USA | Blac
- k-and-White | English | Rated R | 4K DCP\nDIRECTED/WRITTEN BY: Michael Alm
- ereyda\nPRODUCED BY: Amy Hobby\, Mary Sweeney\nWITH: Elina Löwensohn\, Ma
- rtin Donovan\, Peter Fonda\, Jared Harris\nNew 4K restoration of the direc
- tor’s cut. DCP courtesy Grasshopper Film & Arbelos Films.\n\nType: Scree
- nings\n\nMichael Almereyda recombines characters from Bram Stoker and sets
-  them loose in contemporary New York. Nadja (Elina Löwensohn) is a disill
- usioned young vampire who imagines herself liberated by the death of her f
- ather\, Count Dracula\, but the unhinged Dr. Van Helsing (Peter Fonda) wan
- ts to destroy her as well\, interrupting her reunion with twin brother Edg
- ar (Jared Harris). \nShimmering 35mm cinematography alternates with halluc
- inatory Pixelvision to embody the feverish and fragmented nature of the va
- mpire’s passionate feelings. Simon Fisher Turner’s ethereal score is o
- ffset by propulsive 1990s pop songs from My Bloody Valentine\, The Verve\,
-  and Spacehog. Executive producer David Lynch\, who fully financed the fil
- m when other investors faded out\, has a cameo as a hypnotized morgue atte
- ndant. This 4K restoration is the version that premiered at the Toronto In
- ternational Film Festival in 1994\, and is three minutes longer than the c
- ommercial release. —Adapted from notes published by the Museum of Modern
-  Art\, which hosted the New York premiere of the restoration in January 20
- 26
-LOCATION:Academy Museum of Motion Pictures
-URL:https://www.academymuseum.org/en/programs/detail/nadja-01a19e0e-8fd4-c
- f61-bd99-d2eae52f88a1
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Nosferatu: A Symphony of Horror
-DTSTART;TZID=America/Los_Angeles:20261211T143000
-DTEND;TZID=America/Los_Angeles:20261211T160000
-DTSTAMP:20261211T011006Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DTSTAMP:20261212T011257Z
 UID:01a19dc4-31f0-ff20-daed-b7a9887a4082@academymuseum.org
 CATEGORIES:Screenings
-DESCRIPTION:Friday\, December 11\, 2026 at 2:30 pm\n\nLocation: Academy Mu
- seum of Motion Pictures\n\nRuntime: 1h 35m\n\n1922 | 95 min | Germany | Bl
- ack-and-White (tinted) | English intertitles | Not Rated | DCP \nDIRECTED
-  BY: F. W. Murnau \nPRODUCED BY: Enrico Dieckmann\, Albin Grau \nWRITTEN
-  BY: Henrik Galeen \nWITH: Max Schreck\, Alexander Granach\, Gustav von W
- angenheim\, Greta Schröder\n\nType: Screenings\n\nIn the Carpathian Mount
- ains of Transylvania lies a remote castle belonging to the eerie Count Orl
- ok (Max Schreck). Summoned by Orlok to close a deal on a house\, Thomas Hu
- tter (Gustav von Wangenheim) is soon trapped inside\, becoming prey to the
-  nosferatu (vampire). When the nightwalker sets his sights on Hutter’s w
- ife\, Ellen (Greta Schröder)\, Thomas must escape to save his young bride
-  from a deadly fate. Though unauthorized\, F. W. Murnau’s Nosferatu was 
- the first adaptation of Bram Stoker’s novel Dracula. The film’s haunti
- ng visual style\, coupled with Max Schreck’s spine-chilling portrayal of
-  the bloodsucking Count Orlok\, set the bar for all vampire films to follo
- w.
+DESCRIPTION:Friday\, December 11\, 2026\n\nLocation: Academy Museum of Mot
+ ion Pictures\n\nRuntime: 1h 35m\n\n1922 | 95 min | Germany | Black-and-Whi
+ te (tinted) | English intertitles | Not Rated | DCP \nDIRECTED BY: F. W. 
+ Murnau \nPRODUCED BY: Enrico Dieckmann\, Albin Grau \nWRITTEN BY: Henrik
+  Galeen \nWITH: Max Schreck\, Alexander Granach\, Gustav von Wangenheim\,
+  Greta Schröder\n\nType: Screenings\n\nIn the Carpathian Mountains of Tra
+ nsylvania lies a remote castle belonging to the eerie Count Orlok (Max Sch
+ reck). Summoned by Orlok to close a deal on a house\, Thomas Hutter (Gusta
+ v von Wangenheim) is soon trapped inside\, becoming prey to the nosferatu 
+ (vampire). When the nightwalker sets his sights on Hutter’s wife\, Ellen
+  (Greta Schröder)\, Thomas must escape to save his young bride from a dea
+ dly fate. Though unauthorized\, F. W. Murnau’s Nosferatu was the first a
+ daptation of Bram Stoker’s novel Dracula. The film’s haunting visual s
+ tyle\, coupled with Max Schreck’s spine-chilling portrayal of the bloods
+ ucking Count Orlok\, set the bar for all vampire films to follow.
 LOCATION:Academy Museum of Motion Pictures
 URL:https://www.academymuseum.org/en/programs/detail/nosferatu-a-symphony-
  of-horror-01a19dc4-31f0-ff20-daed-b7a9887a4082
@@ -113,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:ParaNorman in 3D
 DTSTART;TZID=America/Los_Angeles:20261212T110000
 DTEND;TZID=America/Los_Angeles:20261212T121500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d92-bdb4-f254-7c39-9417fe7901d3@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, December 12\, 2026 at 11 am\n\nLocation: Academy Mu
@@ -139,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:Pakeezah (The Pure One) in 4K
 DTSTART;TZID=America/Los_Angeles:20261212T143000
 DTEND;TZID=America/Los_Angeles:20261212T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e32-637b-9d61-5b5a-e8a288f572af@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:North American restoration premiere\n\nSaturday\, December 12
@@ -182,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:Kubo and the Two Strings with Live Orchestra
 DTSTART;TZID=America/Los_Angeles:20261212T193000
 DTEND;TZID=America/Los_Angeles:20261212T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19efa-b3d0-a0db-3560-0ebf73aa8501@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Original score by Dario Marianelli\n\nSaturday\, December 12\,
@@ -213,7 +153,7 @@ BEGIN:VEVENT
 SUMMARY:Kwaidan in 4K
 DTSTART;TZID=America/Los_Angeles:20261213T130000
 DTEND;TZID=America/Los_Angeles:20261213T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e08-c9db-091c-087f-95ad9d6fc8ed@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, December 13\, 2026 at 1 pm\n\nLocation: Academy Museu
@@ -243,7 +183,7 @@ BEGIN:VEVENT
 SUMMARY:An Evening with Colman Domingo featuring Sing Sing
 DTSTART;TZID=America/Los_Angeles:20261213T183000
 DTEND;TZID=America/Los_Angeles:20261213T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a1ae41-34fb-1a9f-3e6c-545d77888ea6@academymuseum.org
 CATEGORIES:Conversations,Screenings
 DESCRIPTION:Member presale sold out. Additional tickets go on sale to the 
@@ -276,7 +216,7 @@ BEGIN:VEVENT
 SUMMARY:Karnal
 DTSTART;TZID=America/Los_Angeles:20261214T193000
 DTEND;TZID=America/Los_Angeles:20261214T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e35-2902-a30b-d415-9e83d9a78a3a@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Actor and musician Marc Abaya\; Marie Jamora\, film
@@ -320,7 +260,7 @@ BEGIN:VEVENT
 SUMMARY:The Mummy in 4K
 DTSTART;TZID=America/Los_Angeles:20261216T143000
 DTEND;TZID=America/Los_Angeles:20261216T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dc4-d23c-d97c-7ad6-0505fbda6548@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, December 16\, 2026 at 2:30 pm\n\nLocation: Academy
@@ -346,7 +286,7 @@ BEGIN:VEVENT
 SUMMARY:Love Actually in 4K
 DTSTART;TZID=America/Los_Angeles:20261216T193000
 DTEND;TZID=America/Los_Angeles:20261216T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19daa-99c7-0676-c2cc-d487107de921@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Academy Governor Kim Taylor-Coleman\nSelected by th
@@ -374,7 +314,7 @@ BEGIN:VEVENT
 SUMMARY:Dead Mountaineers Hotel (Hukkunud Alpinisti hotell)
 DTSTART;TZID=America/Los_Angeles:20261216T200000
 DTEND;TZID=America/Los_Angeles:20261216T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e35-b7fc-f43c-6729-eaac9c6a4962@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, December 16\, 2026 at 8 pm\n\nLocation: Academy Mu
@@ -401,7 +341,7 @@ BEGIN:VEVENT
 SUMMARY:The Mummy in 4K
 DTSTART;TZID=America/Los_Angeles:20261217T143000
 DTEND;TZID=America/Los_Angeles:20261217T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dc5-7b45-5234-751e-f82cad01aac2@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, December 17\, 2026 at 2:30 pm\n\nLocation: Academy 
@@ -427,7 +367,7 @@ BEGIN:VEVENT
 SUMMARY:Screamplay in 4K with Rufus Butler Seder
 DTSTART;TZID=America/Los_Angeles:20261217T193000
 DTEND;TZID=America/Los_Angeles:20261217T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e36-6cd2-3b94-6502-41226986e8de@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Rufus Butler Seder\nLos Angeles restoration premier
@@ -469,7 +409,7 @@ BEGIN:VEVENT
 SUMMARY:In Focus: Choreographing Marilyn Monroe
 DTSTART;TZID=America/Los_Angeles:20261218T120000
 DTEND;TZID=America/Los_Angeles:20261218T151500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a1a3a4-1a8c-2267-f9c8-182a60dd5f3a@academymuseum.org
 CATEGORIES:Book Signings,Conversations
 DESCRIPTION:Journalist and dance critic Debra Levine discusses the legacy 
@@ -498,7 +438,7 @@ BEGIN:VEVENT
 SUMMARY:The Mummy in 4K
 DTSTART;TZID=America/Los_Angeles:20261218T143000
 DTEND;TZID=America/Los_Angeles:20261218T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dc5-ea34-df10-4176-d8cf40b623a0@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, December 18\, 2026 at 2:30 pm\n\nLocation: Academy Mu
@@ -523,7 +463,7 @@ BEGIN:VEVENT
 SUMMARY:The Devils in 4K
 DTSTART;TZID=America/Los_Angeles:20261218T193000
 DTEND;TZID=America/Los_Angeles:20261218T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e3b-33ff-e726-7ce6-394e7c146b51@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:New restoration from Clockwork\n\nFriday\, December 18\, 2026 
@@ -559,7 +499,7 @@ BEGIN:VEVENT
 SUMMARY:The Boxtrolls
 DTSTART;TZID=America/Los_Angeles:20261219T110000
 DTEND;TZID=America/Los_Angeles:20261219T121500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d8e-05ab-23b8-e876-62382621a861@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Accessible screening\n\nSaturday\, December 19\, 2026 at 11 am
@@ -592,7 +532,7 @@ BEGIN:VEVENT
 SUMMARY:La Dérive (The Drift) in 4K
 DTSTART;TZID=America/Los_Angeles:20261219T143000
 DTEND;TZID=America/Los_Angeles:20261219T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e31-c2e6-e0bb-6c57-14284f3ee348@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Los Angeles restoration premiere\n\nSaturday\, December 19\, 2
@@ -623,7 +563,7 @@ BEGIN:VEVENT
 SUMMARY:In Which Annie Gives It Those Ones in 4K
 DTSTART;TZID=America/Los_Angeles:20261219T193000
 DTEND;TZID=America/Los_Angeles:20261219T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e37-2a33-c044-8ecd-248373249c32@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:US restoration premiere\n\nSaturday\, December 19\, 2026 at 7:
@@ -654,7 +594,7 @@ BEGIN:VEVENT
 SUMMARY:The Exorcist in 35mm
 DTSTART;TZID=America/Los_Angeles:20261220T140000
 DTEND;TZID=America/Los_Angeles:20261220T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e01-90a6-4562-fb34-b79f8dbda80b@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, December 20\, 2026 at 2 pm\n\nLocation: Academy Museu
@@ -681,7 +621,7 @@ BEGIN:VEVENT
 SUMMARY:Roadshow Version of The Sign of the Cross in 4K
 DTSTART;TZID=America/Los_Angeles:20261220T190000
 DTEND;TZID=America/Los_Angeles:20261220T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e37-d85f-477a-5eef-d8d92d860f85@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Restoration world premiere\n\nSunday\, December 20\, 2026 at 7
@@ -726,7 +666,7 @@ BEGIN:VEVENT
 SUMMARY:The Phantom of the Opera
 DTSTART;TZID=America/Los_Angeles:20261221T143000
 DTEND;TZID=America/Los_Angeles:20261221T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dc6-8a20-6678-c047-80ad446b82c0@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, December 21\, 2026 at 2:30 pm\n\nLocation: Academy Mu
@@ -752,7 +692,7 @@ BEGIN:VEVENT
 SUMMARY:Pelechian Project
 DTSTART;TZID=America/Los_Angeles:20261221T193000
 DTEND;TZID=America/Los_Angeles:20261221T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e38-77ab-5fc2-ce4f-6bc28b32b666@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, December 21\, 2026 at 7:30 pm\n\nLocation: Academy Mu
@@ -787,7 +727,7 @@ BEGIN:VEVENT
 SUMMARY:The Phantom of the Opera
 DTSTART;TZID=America/Los_Angeles:20261223T143000
 DTEND;TZID=America/Los_Angeles:20261223T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dc6-fa53-cd87-8621-6198176d5fab@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, December 23\, 2026 at 2:30 pm\n\nLocation: Academy
@@ -813,7 +753,7 @@ BEGIN:VEVENT
 SUMMARY:The Phantom of the Opera
 DTSTART;TZID=America/Los_Angeles:20261224T143000
 DTEND;TZID=America/Los_Angeles:20261224T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dc7-8b07-7267-4c98-34d50dfb4af1@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, December 24\, 2026 at 2:30 pm\n\nLocation: Academy 
@@ -839,7 +779,7 @@ BEGIN:VEVENT
 SUMMARY:Luca in 3D
 DTSTART;TZID=America/Los_Angeles:20261226T140000
 DTEND;TZID=America/Los_Angeles:20261226T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d98-6b68-53a1-93da-163e3c25e572@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, December 26\, 2026 at 2 pm\n\nLocation: Academy Mus
@@ -866,7 +806,7 @@ BEGIN:VEVENT
 SUMMARY:Prometheus in 3D
 DTSTART;TZID=America/Los_Angeles:20261226T193000
 DTEND;TZID=America/Los_Angeles:20261226T194500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d9d-90dc-93b3-919c-98404222d980@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, December 26\, 2026 at 7:30 pm\n\nLocation: Academy 
@@ -893,7 +833,7 @@ BEGIN:VEVENT
 SUMMARY:The Adventures of Tintin in 3D
 DTSTART;TZID=America/Los_Angeles:20261227T140000
 DTEND;TZID=America/Los_Angeles:20261227T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d99-6a60-40ec-1adc-55cf7e201a02@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, December 27\, 2026 at 2 pm\n\nLocation: Academy Museu
@@ -919,7 +859,7 @@ BEGIN:VEVENT
 SUMMARY:Dawn of the Planet of the Apes in 3D
 DTSTART;TZID=America/Los_Angeles:20261227T193000
 DTEND;TZID=America/Los_Angeles:20261227T194500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d9e-96b1-4b6e-e590-f2aea05c0339@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, December 27\, 2026 at 7:30 pm\n\nLocation: Academy Mu
@@ -948,7 +888,7 @@ BEGIN:VEVENT
 SUMMARY:The Pirates! Band of Misfits in 3D
 DTSTART;TZID=America/Los_Angeles:20261228T140000
 DTEND;TZID=America/Los_Angeles:20261228T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d9a-1135-2b7e-bfb2-fe154e2c2d4f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, December 28\, 2026 at 2 pm\n\nLocation: Academy Museu
@@ -974,7 +914,7 @@ BEGIN:VEVENT
 SUMMARY:Phantom of the Rue Morgue in 3D
 DTSTART;TZID=America/Los_Angeles:20261228T193000
 DTEND;TZID=America/Los_Angeles:20261228T194500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19da1-3c91-0c9e-2eb1-75368a2d0a58@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, December 28\, 2026 at 7:30 pm\n\nLocation: Academy Mu
@@ -999,7 +939,7 @@ BEGIN:VEVENT
 SUMMARY:The Young and Prodigious T.S. Spivet in 3D
 DTSTART;TZID=America/Los_Angeles:20261230T140000
 DTEND;TZID=America/Los_Angeles:20261230T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d9a-f4c4-6b91-ce47-f6c6ef97b28f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, December 30\, 2026 at 2 pm\n\nLocation: Academy Mu
@@ -1029,7 +969,7 @@ BEGIN:VEVENT
 SUMMARY:Life of Pi in 3D
 DTSTART;TZID=America/Los_Angeles:20261230T193000
 DTEND;TZID=America/Los_Angeles:20261230T194500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19da1-d810-8c8b-1e0c-0caa488d7d69@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, December 30\, 2026 at 7:30 pm\n\nLocation: Academy
@@ -1055,7 +995,7 @@ BEGIN:VEVENT
 SUMMARY:Inferno in 3D
 DTSTART;TZID=America/Los_Angeles:20261231T140000
 DTEND;TZID=America/Los_Angeles:20261231T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19da3-37a2-ba6b-9e1f-0b0bd459e06a@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, December 31\, 2026 at 2 pm\n\nLocation: Academy Mus
@@ -1078,7 +1018,7 @@ BEGIN:VEVENT
 SUMMARY:Kubo and the Two Strings
 DTSTART;TZID=America/Los_Angeles:20270102T110000
 DTEND;TZID=America/Los_Angeles:20270102T121500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d93-1c88-7514-0e9c-9c5fdf34d57b@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, January 2\, 2027 at 11 am\n\nLocation: Academy Muse
@@ -1105,7 +1045,7 @@ BEGIN:VEVENT
 SUMMARY:The Apartment in 4K
 DTSTART;TZID=America/Los_Angeles:20270102T193000
 DTEND;TZID=America/Los_Angeles:20270102T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e0a-520a-24ea-bbda-33f0a57925d9@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: John Mirisch\, Larry Mirisch\, Richard Mirisch\n\nS
@@ -1133,7 +1073,7 @@ BEGIN:VEVENT
 SUMMARY:Phantom of the Paradise in 35mm
 DTSTART;TZID=America/Los_Angeles:20270103T140000
 DTEND;TZID=America/Los_Angeles:20270103T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e02-955c-c70e-0a90-6ac8ef19109f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 3\, 2027 at 2 pm\n\nLocation: Academy Museum 
@@ -1161,7 +1101,7 @@ BEGIN:VEVENT
 SUMMARY:The Magnificent Seven in 4K
 DTSTART;TZID=America/Los_Angeles:20270103T183000
 DTEND;TZID=America/Los_Angeles:20270103T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e0b-5ed6-d7a2-377a-0493d9f03125@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 3\, 2027 at 6:30 pm\n\nLocation: Academy Muse
@@ -1185,7 +1125,7 @@ BEGIN:VEVENT
 SUMMARY:Fiddler on the Roof in 35mm
 DTSTART;TZID=America/Los_Angeles:20270104T190000
 DTEND;TZID=America/Los_Angeles:20270104T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e0c-3088-577f-28a8-2d7ebe7f3b52@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, January 4\, 2027 at 7 pm\n\nLocation: Academy Museum 
@@ -1210,7 +1150,7 @@ BEGIN:VEVENT
 SUMMARY:The Pink Panther preceded by The Pink Phink
 DTSTART;TZID=America/Los_Angeles:20270110T183000
 DTEND;TZID=America/Los_Angeles:20270110T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e0e-ce0f-0462-18b3-6c26639b329e@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 10\, 2027 at 6:30 pm\n\nLocation: Academy Mus
@@ -1229,7 +1169,7 @@ BEGIN:VEVENT
 SUMMARY:The Cabinet of Dr. Caligari
 DTSTART;TZID=America/Los_Angeles:20270111T143000
 DTEND;TZID=America/Los_Angeles:20270111T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dc8-db25-c731-9985-1491553d7738@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, January 11\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -1256,7 +1196,7 @@ BEGIN:VEVENT
 SUMMARY:The Thomas Crown Affair in 4K
 DTSTART;TZID=America/Los_Angeles:20270111T193000
 DTEND;TZID=America/Los_Angeles:20270111T203000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e12-10cd-2e72-ef62-f4320686752e@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, January 11\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -1282,7 +1222,7 @@ BEGIN:VEVENT
 SUMMARY:The Cabinet of Dr. Caligari
 DTSTART;TZID=America/Los_Angeles:20270113T143000
 DTEND;TZID=America/Los_Angeles:20270113T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dc9-7b80-2924-9643-d840edffe857@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, January 13\, 2027 at 2:30 pm\n\nLocation: Academy 
@@ -1309,7 +1249,7 @@ BEGIN:VEVENT
 SUMMARY:Natural Born Killers in 35mm
 DTSTART;TZID=America/Los_Angeles:20270113T193000
 DTEND;TZID=America/Los_Angeles:20270113T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dab-a731-6e98-b2fe-ddf2136b0b0f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Cinematographers Branch\n\nWednesday\, January
@@ -1339,7 +1279,7 @@ SUMMARY:An Evening with a Wizard: Animation Visionary Mike Jittlov in Pers
  on
 DTSTART;TZID=America/Los_Angeles:20270114T193000
 DTEND;TZID=America/Los_Angeles:20270114T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e34-2b72-b7bd-0d6a-4e615d6acc86@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Mike Jittlov\n\nThursday\, January 14\, 2027 at 7:3
@@ -1379,7 +1319,7 @@ BEGIN:VEVENT
 SUMMARY:The Cabinet of Dr. Caligari
 DTSTART;TZID=America/Los_Angeles:20270115T143000
 DTEND;TZID=America/Los_Angeles:20270115T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dc9-fc74-1a0b-db82-8465c36a117f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, January 15\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -1406,7 +1346,7 @@ BEGIN:VEVENT
 SUMMARY:The Quatermass Xperiment with Quatermass 2
 DTSTART;TZID=America/Los_Angeles:20270115T193000
 DTEND;TZID=America/Los_Angeles:20270115T213000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e17-1f05-dcff-d17e-e33fce2e2c1a@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, January 15\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -1430,7 +1370,7 @@ BEGIN:VEVENT
 SUMMARY:Missing Link in 4K Dolby Vision
 DTSTART;TZID=America/Los_Angeles:20270116T110000
 DTEND;TZID=America/Los_Angeles:20270116T121500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d94-7579-c916-d52e-f89b25634341@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, January 16\, 2027 at 11 am\n\nLocation: Academy Mus
@@ -1457,7 +1397,7 @@ BEGIN:VEVENT
 SUMMARY:West Side Story in 70mm
 DTSTART;TZID=America/Los_Angeles:20270116T143000
 DTEND;TZID=America/Los_Angeles:20270116T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19f00-0883-e436-73f8-7c187852a5e6@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: actor George Chakiris\n\nSaturday\, January 16\, 20
@@ -1488,7 +1428,7 @@ BEGIN:VEVENT
 SUMMARY:X The Unknown in 4K
 DTSTART;TZID=America/Los_Angeles:20270116T193000
 DTEND;TZID=America/Los_Angeles:20270116T213000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e1a-3c09-9dea-c6a3-2de06fc65fde@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, January 16\, 2027 at 7:30 pm\n\nLocation: Academy M
@@ -1513,7 +1453,7 @@ BEGIN:VEVENT
 SUMMARY:The Omen with screenwriter David Seltzer and Don Mancini
 DTSTART;TZID=America/Los_Angeles:20270117T140000
 DTEND;TZID=America/Los_Angeles:20270117T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e03-3370-4785-e620-a41f14ebfcb9@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: screenwriter David Seltzer and Don Mancini\n\nSunda
@@ -1542,7 +1482,7 @@ BEGIN:VEVENT
 SUMMARY:The Curse of Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270117T183000
 DTEND;TZID=America/Los_Angeles:20270117T203000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e1b-c8f8-2d2b-72a8-8ede6fe5fb5a@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 17\, 2027 at 6:30 pm\n\nLocation: Academy Mus
@@ -1568,7 +1508,7 @@ BEGIN:VEVENT
 SUMMARY:Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270118T143000
 DTEND;TZID=America/Los_Angeles:20270118T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dca-989c-abe4-e3d5-99a0d9a2aade@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, January 18\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -1594,7 +1534,7 @@ BEGIN:VEVENT
 SUMMARY:The Nanny
 DTSTART;TZID=America/Los_Angeles:20270118T193000
 DTEND;TZID=America/Los_Angeles:20270118T203000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e1c-a05e-d7dd-4b03-2e72b5dbbfe1@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, January 18\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -1619,7 +1559,7 @@ BEGIN:VEVENT
 SUMMARY:Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270120T143000
 DTEND;TZID=America/Los_Angeles:20270120T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dcb-1e7f-f0fb-bff8-d49cd323157c@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, January 20\, 2027 at 2:30 pm\n\nLocation: Academy 
@@ -1645,7 +1585,7 @@ BEGIN:VEVENT
 SUMMARY:Pennies from Heaven in 35mm
 DTSTART;TZID=America/Los_Angeles:20270120T193000
 DTEND;TZID=America/Los_Angeles:20270120T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dad-56bc-3f4b-2db9-3efd1fb39769@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Costume Designers Branch\n\nWednesday\, Januar
@@ -1676,7 +1616,7 @@ BEGIN:VEVENT
 SUMMARY:The Plague of the Zombies
 DTSTART;TZID=America/Los_Angeles:20270121T193000
 DTEND;TZID=America/Los_Angeles:20270121T203000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e1d-48a7-1c7a-891f-038260a17709@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, January 21\, 2027 at 7:30 pm\n\nLocation: Academy M
@@ -1698,7 +1638,7 @@ BEGIN:VEVENT
 SUMMARY:Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270122T143000
 DTEND;TZID=America/Los_Angeles:20270122T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dcb-981e-1825-7662-86531e1c9e14@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, January 22\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -1724,7 +1664,7 @@ BEGIN:VEVENT
 SUMMARY:Quatermass and the Pit (Five Million Years to Earth) in 35mm
 DTSTART;TZID=America/Los_Angeles:20270122T193000
 DTEND;TZID=America/Los_Angeles:20270122T203000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e1e-0c91-26be-5a26-99eda946eae7@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, January 22\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -1750,7 +1690,7 @@ BEGIN:VEVENT
 SUMMARY:Coraline
 DTSTART;TZID=America/Los_Angeles:20270123T110000
 DTEND;TZID=America/Los_Angeles:20270123T121500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d95-19cb-daf2-7e74-71248ba9ca1f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, January 23\, 2027 at 11 am\n\nLocation: Academy Mus
@@ -1778,7 +1718,7 @@ BEGIN:VEVENT
 SUMMARY:In the Heat of the Night
 DTSTART;TZID=America/Los_Angeles:20270123T150000
 DTEND;TZID=America/Los_Angeles:20270123T163000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e14-2ad6-8ddc-1d3e-0edc3158c8be@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, January 23\, 2027 at 3 pm\n\nLocation: Academy Muse
@@ -1803,7 +1743,7 @@ BEGIN:VEVENT
 SUMMARY:Cabin Fever with Eli Roth
 DTSTART;TZID=America/Los_Angeles:20270123T193000
 DTEND;TZID=America/Los_Angeles:20270123T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e25-cc7e-84b3-63bc-4276bc8a6a52@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Eli Roth\n\nSaturday\, January 23\, 2027 at 7:30 pm
@@ -1835,7 +1775,7 @@ BEGIN:VEVENT
 SUMMARY:Poltergeist in 35mm
 DTSTART;TZID=America/Los_Angeles:20270124T140000
 DTEND;TZID=America/Los_Angeles:20270124T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e04-09cb-4dc3-6168-871b62370923@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 24\, 2027 at 2 pm\n\nLocation: Academy Museum
@@ -1865,7 +1805,7 @@ BEGIN:VEVENT
 SUMMARY:The Devil Rides Out (The Devil’s Bride)
 DTSTART;TZID=America/Los_Angeles:20270124T183000
 DTEND;TZID=America/Los_Angeles:20270124T203000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e1e-6355-8021-bdb2-a195d4941f2d@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 24\, 2027 at 6:30 pm\n\nLocation: Academy Mus
@@ -1891,7 +1831,7 @@ BEGIN:VEVENT
 SUMMARY:The Vampire Bat
 DTSTART;TZID=America/Los_Angeles:20270125T143000
 DTEND;TZID=America/Los_Angeles:20270125T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dcc-22ec-79b4-3db2-082f2d0db25b@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, January 25\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -1918,7 +1858,7 @@ BEGIN:VEVENT
 SUMMARY:The Vampire Bat
 DTSTART;TZID=America/Los_Angeles:20270127T143000
 DTEND;TZID=America/Los_Angeles:20270127T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dcc-8391-decf-849b-d6b8ddf7078f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, January 27\, 2027 at 2:30 pm\n\nLocation: Academy 
@@ -1945,7 +1885,7 @@ BEGIN:VEVENT
 SUMMARY:Thelma & Louise in 4K
 DTSTART;TZID=America/Los_Angeles:20270127T193000
 DTEND;TZID=America/Los_Angeles:20270127T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a1d20c-8d10-acf5-e809-aca63586c389@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Directors Branch\n\nWednesday\, January 27\, 2
@@ -1972,7 +1912,7 @@ BEGIN:VEVENT
 SUMMARY:The Vampire Lovers in 35mm
 DTSTART;TZID=America/Los_Angeles:20270128T193000
 DTEND;TZID=America/Los_Angeles:20270128T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e1f-8150-98be-3216-84566982157e@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, January 28\, 2027 at 7:30 pm\n\nLocation: Academy M
@@ -1998,7 +1938,7 @@ BEGIN:VEVENT
 SUMMARY:Gallery Spotlight: Cinematic Moodscape of Glow
 DTSTART;TZID=America/Los_Angeles:20270129T120000
 DTEND;TZID=America/Los_Angeles:20270129T133000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:019f24e5-5ac5-3985-fa8e-7eb6c995c113@academymuseum.org
 CATEGORIES:Conversations
 DESCRIPTION:Friday\, January 29\, 2027 at Noon\n\nLocation: Ted Mann Lower
@@ -2016,7 +1956,7 @@ BEGIN:VEVENT
 SUMMARY:The Vampire Bat
 DTSTART;TZID=America/Los_Angeles:20270129T143000
 DTEND;TZID=America/Los_Angeles:20270129T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dcd-1702-2ef2-300a-283debf566b6@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, January 29\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -2043,7 +1983,7 @@ BEGIN:VEVENT
 SUMMARY:The Legend of the 7 Golden Vampires (The 7 Brothers Meet Dracula)
 DTSTART;TZID=America/Los_Angeles:20270129T193000
 DTEND;TZID=America/Los_Angeles:20270129T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e20-1912-794b-9141-9160c0003a3d@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, January 29\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -2067,7 +2007,7 @@ BEGIN:VEVENT
 SUMMARY:ParaNorman
 DTSTART;TZID=America/Los_Angeles:20270130T110000
 DTEND;TZID=America/Los_Angeles:20270130T121500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d8f-204b-84fb-76e9-b92e496c9aa1@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Accessible screening\n\nSaturday\, January 30\, 2027 at 11 am
@@ -2096,7 +2036,7 @@ BEGIN:VEVENT
 SUMMARY:Captain Kronos: Vampire Hunter in 4K
 DTSTART;TZID=America/Los_Angeles:20270130T193000
 DTEND;TZID=America/Los_Angeles:20270130T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e20-8f9c-3fdd-c4b2-8780f68fb030@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, January 30\, 2027 at 7:30 pm\n\nLocation: Academy M
@@ -2121,7 +2061,7 @@ BEGIN:VEVENT
 SUMMARY:Misery in 35mm
 DTSTART;TZID=America/Los_Angeles:20270131T140000
 DTEND;TZID=America/Los_Angeles:20270131T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e04-abf8-ab11-db49-e70b7005f1b0@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 31\, 2027 at 2 pm\n\nLocation: Academy Museum
@@ -2150,7 +2090,7 @@ BEGIN:VEVENT
 SUMMARY:The Great Escape in 4K
 DTSTART;TZID=America/Los_Angeles:20270131T183000
 DTEND;TZID=America/Los_Angeles:20270131T213000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19f03-35a2-d3b0-5a81-751357f001dd@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 31\, 2027 at 6:30 pm\n\nLocation: Academy Mus
@@ -2176,7 +2116,7 @@ BEGIN:VEVENT
 SUMMARY:Dr. Jekyll and Mr. Hyde
 DTSTART;TZID=America/Los_Angeles:20270201T143000
 DTEND;TZID=America/Los_Angeles:20270201T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dcd-fd4f-501c-5b3a-6c6ae5010888@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 1\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -2202,7 +2142,7 @@ BEGIN:VEVENT
 SUMMARY:Dr. Jekyll and Mr. Hyde
 DTSTART;TZID=America/Los_Angeles:20270203T143000
 DTEND;TZID=America/Los_Angeles:20270203T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dcf-fc1b-5386-ef57-30c9a56ddec9@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, February 3\, 2027 at 2:30 pm\n\nLocation: Academy 
@@ -2228,7 +2168,7 @@ BEGIN:VEVENT
 SUMMARY:Crumb
 DTSTART;TZID=America/Los_Angeles:20270203T193000
 DTEND;TZID=America/Los_Angeles:20270203T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19db2-05c0-08e5-c029-c88616181db7@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Documentary Branch\n\nWednesday\, February 3\,
@@ -2253,7 +2193,7 @@ BEGIN:VEVENT
 SUMMARY:Bessie
 DTSTART;TZID=America/Los_Angeles:20270204T193000
 DTEND;TZID=America/Los_Angeles:20270204T213000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e03-31be-d223-04cd-00e7f4100b83@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, February 4\, 2027 at 7:30 pm\n\nLocation: Academy M
@@ -2277,7 +2217,7 @@ BEGIN:VEVENT
 SUMMARY:Dr. Jekyll and Mr. Hyde
 DTSTART;TZID=America/Los_Angeles:20270205T143000
 DTEND;TZID=America/Los_Angeles:20270205T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dd0-8c21-2d4f-9a39-d1eb714ffe6d@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 5\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -2303,7 +2243,7 @@ BEGIN:VEVENT
 SUMMARY:Rafiki
 DTSTART;TZID=America/Los_Angeles:20270205T193000
 DTEND;TZID=America/Los_Angeles:20270205T213000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e04-5026-8ba9-8f42-2e2fd93a9846@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 5\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -2328,7 +2268,7 @@ BEGIN:VEVENT
 SUMMARY:The Boxtrolls
 DTSTART;TZID=America/Los_Angeles:20270206T110000
 DTEND;TZID=America/Los_Angeles:20270206T121500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d95-e441-f846-1481-ff49ef2613ac@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, February 6\, 2027 at 11 am\n\nLocation: Academy Mus
@@ -2358,7 +2298,7 @@ SUMMARY:Veteran + Veteran 2: I\, The Executioner with Ryoo Seung-wan and J
  ung Hae In
 DTSTART;TZID=America/Los_Angeles:20270206T140000
 DTEND;TZID=America/Los_Angeles:20270206T163000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a1ada0-a2f7-9f07-8944-e65159397a4a@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Ryoo Seung-wan and Jung Hae In\n\nSaturday\, Februa
@@ -2394,7 +2334,7 @@ BEGIN:VEVENT
 SUMMARY:Black Horror Stories
 DTSTART;TZID=America/Los_Angeles:20270206T150000
 DTEND;TZID=America/Los_Angeles:20270206T163000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a1a397-d280-07b4-b0a9-8bf8657e9c03@academymuseum.org
 CATEGORIES:Conversations
 DESCRIPTION:Writer/director Rusty Cundieff and author/producer Tananarive 
@@ -2419,7 +2359,7 @@ BEGIN:VEVENT
 SUMMARY:Shorts Night #1: In a Sapphic Afrofuture
 DTSTART;TZID=America/Los_Angeles:20270206T193000
 DTEND;TZID=America/Los_Angeles:20270206T213000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e05-0165-88b1-be3e-3e402edb80df@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, February 6\, 2027 at 7:30 pm\n\nLocation: Academy M
@@ -2454,7 +2394,7 @@ BEGIN:VEVENT
 SUMMARY:The Silence of the Lambs in 35mm
 DTSTART;TZID=America/Los_Angeles:20270207T140000
 DTEND;TZID=America/Los_Angeles:20270207T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e05-3cd2-cc12-b46f-9806c5e83522@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: actor Jodie Foster\n\nSunday\, February 7\, 2027 at
@@ -2485,7 +2425,7 @@ BEGIN:VEVENT
 SUMMARY:Bride of Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270208T143000
 DTEND;TZID=America/Los_Angeles:20270208T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dd1-70e7-81aa-2a51-beb16875b05b@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 8\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -2511,7 +2451,7 @@ BEGIN:VEVENT
 SUMMARY:Dreams in Nightmares
 DTSTART;TZID=America/Los_Angeles:20270208T193000
 DTEND;TZID=America/Los_Angeles:20270208T213000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e06-18ae-b426-6677-a432f50563cc@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 8\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -2534,7 +2474,7 @@ BEGIN:VEVENT
 SUMMARY:Bride of Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270210T143000
 DTEND;TZID=America/Los_Angeles:20270210T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dd1-cd02-341b-35a8-4e83f9ba02f0@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, February 10\, 2027 at 2:30 pm\n\nLocation: Academy
@@ -2560,7 +2500,7 @@ BEGIN:VEVENT
 SUMMARY:Midnight Run in 35mm
 DTSTART;TZID=America/Los_Angeles:20270210T193000
 DTEND;TZID=America/Los_Angeles:20270210T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19db2-a282-77cb-9f63-10c8424090ce@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Executives Branch\n\nWednesday\, February 10\,
@@ -2588,7 +2528,7 @@ BEGIN:VEVENT
 SUMMARY:Stranger Inside
 DTSTART;TZID=America/Los_Angeles:20270211T193000
 DTEND;TZID=America/Los_Angeles:20270211T213000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e06-c8a1-c1cf-b147-cc1ed3ec3ad2@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, February 11\, 2027 at 7:30 pm\n\nLocation: Academy 
@@ -2612,7 +2552,7 @@ BEGIN:VEVENT
 SUMMARY:Bride of Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270212T143000
 DTEND;TZID=America/Los_Angeles:20270212T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dd2-678a-7bbf-ccad-84b0cd7d317a@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 12\, 2027 at 2:30 pm\n\nLocation: Academy Mu
@@ -2638,7 +2578,7 @@ BEGIN:VEVENT
 SUMMARY:Kubo and the Two Strings
 DTSTART;TZID=America/Los_Angeles:20270213T110000
 DTEND;TZID=America/Los_Angeles:20270213T121500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d96-5b77-cd07-18f9-1cb464ef05b5@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, February 13\, 2027 at 11 am\n\nLocation: Academy Mu
@@ -2666,7 +2606,7 @@ BEGIN:VEVENT
 SUMMARY:Shorts Night #2: On Becoming
 DTSTART;TZID=America/Los_Angeles:20270213T193000
 DTEND;TZID=America/Los_Angeles:20270213T213000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e07-bc95-51a7-26eb-594f3fcfa9bb@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, February 13\, 2027 at 7:30 pm\n\nLocation: Academy 
@@ -2699,7 +2639,7 @@ BEGIN:VEVENT
 SUMMARY:Bram Stoker’s Dracula in 4K
 DTSTART;TZID=America/Los_Angeles:20270214T140000
 DTEND;TZID=America/Los_Angeles:20270214T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e05-d5b9-ef27-8593-93bb42596147@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, February 14\, 2027 at 2 pm\n\nLocation: Academy Museu
@@ -2726,7 +2666,7 @@ BEGIN:VEVENT
 SUMMARY:Black Burns Fast
 DTSTART;TZID=America/Los_Angeles:20270214T183000
 DTEND;TZID=America/Los_Angeles:20270214T213000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e08-e5aa-fadb-bc35-6d2161dac15d@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, February 14\, 2027 at 6:30 pm\n\nLocation: Academy Mu
@@ -2751,7 +2691,7 @@ BEGIN:VEVENT
 SUMMARY:Murders in the Rue Morgue
 DTSTART;TZID=America/Los_Angeles:20270215T143000
 DTEND;TZID=America/Los_Angeles:20270215T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dd3-15bd-643a-9b60-3e7c97d59b48@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 15\, 2027 at 2:30 pm\n\nLocation: Academy Mu
@@ -2777,7 +2717,7 @@ BEGIN:VEVENT
 SUMMARY:Pariah
 DTSTART;TZID=America/Los_Angeles:20270215T193000
 DTEND;TZID=America/Los_Angeles:20270215T213000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e08-63f9-65b4-513f-2296ed9fe8ef@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 15\, 2027 at 7:30 pm\n\nLocation: Academy Mu
@@ -2801,7 +2741,7 @@ BEGIN:VEVENT
 SUMMARY:Murders in the Rue Morgue
 DTSTART;TZID=America/Los_Angeles:20270217T143000
 DTEND;TZID=America/Los_Angeles:20270217T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dd3-843c-6329-6847-20b3487aa6dd@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, February 17\, 2027 at 2:30 pm\n\nLocation: Academy
@@ -2827,7 +2767,7 @@ BEGIN:VEVENT
 SUMMARY:Brokeback Mountain in 35mm
 DTSTART;TZID=America/Los_Angeles:20270217T193000
 DTEND;TZID=America/Los_Angeles:20270217T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19db3-63da-861d-2343-67bb7b84fb2b@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Film Editors Branch\n\nWednesday\, February 17
@@ -2857,7 +2797,7 @@ BEGIN:VEVENT
 SUMMARY:The Pornographers in 4K
 DTSTART;TZID=America/Los_Angeles:20270218T193000
 DTEND;TZID=America/Los_Angeles:20270218T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19f04-45e7-b9ca-909a-c1403adc1f35@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, February 18\, 2027 at 7:30 pm\n\nLocation: Academy 
@@ -2889,7 +2829,7 @@ BEGIN:VEVENT
 SUMMARY:Murders in the Rue Morgue
 DTSTART;TZID=America/Los_Angeles:20270219T143000
 DTEND;TZID=America/Los_Angeles:20270219T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dd4-2c5a-9dec-4c2f-9a8549eaf743@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 19\, 2027 at 2:30 pm\n\nLocation: Academy Mu
@@ -2915,7 +2855,7 @@ BEGIN:VEVENT
 SUMMARY:Intentions of Murder in 4K
 DTSTART;TZID=America/Los_Angeles:20270219T193000
 DTEND;TZID=America/Los_Angeles:20270219T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19f05-826e-f22f-79f8-25344fe87256@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 19\, 2027 at 7:30 pm\n\nLocation: Academy Mu
@@ -2941,7 +2881,7 @@ BEGIN:VEVENT
 SUMMARY:Missing Link in 4K Dolby Vision
 DTSTART;TZID=America/Los_Angeles:20270220T110000
 DTEND;TZID=America/Los_Angeles:20270220T121500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19d96-ec21-82d3-d630-c1a140f02f96@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, February 20\, 2027 at 11 am\n\nLocation: Academy Mu
@@ -2968,7 +2908,7 @@ BEGIN:VEVENT
 SUMMARY:The Insect Woman in 4K
 DTSTART;TZID=America/Los_Angeles:20270220T143000
 DTEND;TZID=America/Los_Angeles:20270220T163000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19f0a-920d-44ec-889f-14cba7765e7d@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, February 20\, 2027 at 2:30 pm\n\nLocation: Academy 
@@ -2999,7 +2939,7 @@ BEGIN:VEVENT
 SUMMARY:Sinners in 70mm
 DTSTART;TZID=America/Los_Angeles:20270221T140000
 DTEND;TZID=America/Los_Angeles:20270221T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e06-93e6-8d96-8746-3e1f20c3fd0b@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, February 21\, 2027 at 2 pm\n\nLocation: Academy Museu
@@ -3027,7 +2967,7 @@ BEGIN:VEVENT
 SUMMARY:A Man Vanishes
 DTSTART;TZID=America/Los_Angeles:20270221T183000
 DTEND;TZID=America/Los_Angeles:20270221T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19f06-4a08-484a-fad3-117eb8ff0fa1@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, February 21\, 2027 at 6:30 pm\n\nLocation: Academy Mu
@@ -3052,7 +2992,7 @@ BEGIN:VEVENT
 SUMMARY:Dracula in 4K
 DTSTART;TZID=America/Los_Angeles:20270222T143000
 DTEND;TZID=America/Los_Angeles:20270222T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dd5-18b7-50ea-a4c5-ed9626e40b6c@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 22\, 2027 at 2:30 pm\n\nLocation: Academy Mu
@@ -3077,7 +3017,7 @@ BEGIN:VEVENT
 SUMMARY:Vengeance Is Mine in 35mm
 DTSTART;TZID=America/Los_Angeles:20270222T193000
 DTEND;TZID=America/Los_Angeles:20270222T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19f07-31b5-2120-8fb6-4e3b13c0562f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 22\, 2027 at 7:30 pm\n\nLocation: Academy Mu
@@ -3103,7 +3043,7 @@ BEGIN:VEVENT
 SUMMARY:Blade Runner: The Final Cut in 4K
 DTSTART;TZID=America/Los_Angeles:20270224T193000
 DTEND;TZID=America/Los_Angeles:20270224T223000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19db4-09d4-853c-c06c-6df0960c07a6@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Makeup Artists and Hairstylists Branch\nIn per
@@ -3136,7 +3076,7 @@ BEGIN:VEVENT
 SUMMARY:Dracula in 4K
 DTSTART;TZID=America/Los_Angeles:20270225T143000
 DTEND;TZID=America/Los_Angeles:20270225T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dd5-7f3b-d42a-759d-0e2135babad3@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, February 25\, 2027 at 2:30 pm\n\nLocation: Academy 
@@ -3161,7 +3101,7 @@ BEGIN:VEVENT
 SUMMARY:Profound Desire of the Gods in 4K
 DTSTART;TZID=America/Los_Angeles:20270225T193000
 DTEND;TZID=America/Los_Angeles:20270225T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19f07-ac1f-eb14-446a-c25b32cdaee1@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, February 25\, 2027 at 7:30 pm\n\nLocation: Academy 
@@ -3187,7 +3127,7 @@ BEGIN:VEVENT
 SUMMARY:Gallery Spotlight: Archiving the Life of Marilyn Monroe
 DTSTART;TZID=America/Los_Angeles:20270226T120000
 DTEND;TZID=America/Los_Angeles:20270226T130000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a1a39c-5b38-bf07-3f7f-bd0e8ddb3bc5@academymuseum.org
 CATEGORIES:Conversations
 DESCRIPTION:Marilyn Monroe scholar and collector Scott Fortner offers an i
@@ -3212,7 +3152,7 @@ BEGIN:VEVENT
 SUMMARY:Dracula in 4K
 DTSTART;TZID=America/Los_Angeles:20270226T143000
 DTEND;TZID=America/Los_Angeles:20270226T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19dd5-df8f-182e-ef82-f2b400fea2fe@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 26\, 2027 at 2:30 pm\n\nLocation: Academy Mu
@@ -3237,7 +3177,7 @@ BEGIN:VEVENT
 SUMMARY:The Ballad of Narayama
 DTSTART;TZID=America/Los_Angeles:20270226T193000
 DTEND;TZID=America/Los_Angeles:20270226T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19f08-695b-02b3-bfb7-ec714ef15f1c@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 26\, 2027 at 7:30 pm\n\nLocation: Academy Mu
@@ -3265,7 +3205,7 @@ BEGIN:VEVENT
 SUMMARY:Coraline
 DTSTART;TZID=America/Los_Angeles:20270227T110000
 DTEND;TZID=America/Los_Angeles:20270227T121500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19f09-b5f0-6995-5d83-812303cb3070@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Accessible screening\n\nSaturday\, February 27\, 2027 at 11 am
@@ -3296,7 +3236,7 @@ BEGIN:VEVENT
 SUMMARY:Nitrate Kisses
 DTSTART;TZID=America/Los_Angeles:20270227T150000
 DTEND;TZID=America/Los_Angeles:20270227T163000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a257d8-5bb2-35f0-ea49-c0c4edfedadf@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Florrie Burke\nNew restoration\n\nSaturday\, Februa
@@ -3338,7 +3278,7 @@ BEGIN:VEVENT
 SUMMARY:A Quiet Place in DolbyVision
 DTSTART;TZID=America/Los_Angeles:20270228T140000
 DTEND;TZID=America/Los_Angeles:20270228T160000
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19e07-2040-9abc-ca10-e5dace15a2db@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, February 28\, 2027 at 2 pm\n\nLocation: Academy Museu
@@ -3367,7 +3307,7 @@ BEGIN:VEVENT
 SUMMARY:The Eel
 DTSTART;TZID=America/Los_Angeles:20270228T183000
 DTEND;TZID=America/Los_Angeles:20270228T211500
-DTSTAMP:20261211T011006Z
+DTSTAMP:20261212T011257Z
 UID:01a19f08-fd75-89ae-de19-7fdcd8ed0ceb@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, February 28\, 2027 at 6:30 pm\n\nLocation: Academy Mu
