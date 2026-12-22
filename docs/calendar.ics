@@ -25,70 +25,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:The Phantom of the Opera
-DTSTART;TZID=America/Los_Angeles:20261221T143000
-DTEND;TZID=America/Los_Angeles:20261221T160000
-DTSTAMP:20261221T173814Z
-UID:01a19dc6-8a20-6678-c047-80ad446b82c0@academymuseum.org
-CATEGORIES:Screenings
-DESCRIPTION:Monday\, December 21\, 2026 at 2:30 pm\n\nLocation: Academy Mu
- seum of Motion Pictures\n\nRuntime: 1h 32m\n\n1925 | 92 min | USA | Black-
- and-White/Color | English intertitles | Not Rated | DCP \nDIRECTED BY: Ru
- pert Julian \nPRODUCED BY: Carl Laemmle \nWRITTEN BY: Elliott J. Clawson
-  \nWITH: Lon Chaney\, Mary Philbin\, Norman Kerry\n\nType: Screenings\n\n
- In this first American adaptation of French author Gaston Leroux’s celeb
- rated 1910 novel of the same name\, Erik (Lon Chaney)\, the elusive phanto
- m haunting the Paris Opera House\, creates havoc for the new owners in his
-  quest to promote his pupil\, Christine Daaé (Mary Philbin).  Erik’s a
- ppearance was kept secret from marketing materials\, saving Chaney’s ter
- rifying makeup design for the public to discover in theaters. Movie houses
-  were urged to carry smelling salts\, as Erik’s unmasking was reported t
- o cause audience members—unaccustomed to such graphic horror—to faint.
-  This program presents the 1929 theatrical version\, restored from archiva
- l 35mm elements.
-LOCATION:Academy Museum of Motion Pictures
-URL:https://www.academymuseum.org/en/programs/detail/the-phantom-of-the-op
- era-01a19dc6-8a20-6678-c047-80ad446b82c0
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pelechian Project
-DTSTART;TZID=America/Los_Angeles:20261221T193000
-DTEND;TZID=America/Los_Angeles:20261221T211500
-DTSTAMP:20261221T173814Z
-UID:01a19e38-77ab-5fc2-ce4f-6bc28b32b666@academymuseum.org
-CATEGORIES:Screenings
-DESCRIPTION:Monday\, December 21\, 2026 at 7:30 pm\n\nLocation: Academy Mu
- seum of Motion Pictures\n\nRuntime: 11m\n\nAll films directed by Artavazd 
- Pelechian.\nLand of the People (Մարդկանց երկիրը)  \n1966 | 
- 11 min | USSR | Black-and-White | Sound | Not Rated | 4K DCP\nBeginning (S
- kizbe)  \n1967 | 9 min | Armenia\, USSR | Black-and-White | Sound | Not R
- ated | 4K DCP\nWe (Մենք) \n1969 | 24 min | USSR | Black-and-White | A
- rmenian with English subtitles | Not Rated | 4K DCP\nThe Seasons (Տարվ
- ա եղանակները) \n1975 | 31 min | Armenia | Black-and-White | So
- und | Not Rated | 4K\n\nType: Screenings\n\nArtavazd Pelechian (b. Soviet 
- Armenia\, 1938) is one of the key Armenian filmmakers. The father of dista
- nce editing\, he works at the border of documentary and fiction\, giving t
- he mundane a new depth\, and discovering the poetry in the real. His works
-  explore collective memory\, nature\, and humanity beyond traditional narr
- ative cinema. The restoration project was launched by Coproduction Office 
- in partnership with Cineteca di Bologna under the director’s supervision
- . As Pelechian himself has said about his work\, “The Armenian people ar
- e a ‘we’ that forms just one part of a larger ‘We.’ Every element
- \, every frame\, contains the genetic code of the whole film. There are no
-  accidental shots. Each detail has been carefully conceived and stands as 
- a reflection of the whole.”  \nThis program showcases a selection of h
- is short films\, each of which was recently restored from the 35mm origina
- l camera and sound negatives. —Adapted from text published by the Cannes
-  Film Festival\, which hosted the world restoration premieres of the below
-  titles.
-LOCATION:Academy Museum of Motion Pictures
-URL:https://www.academymuseum.org/en/programs/detail/pelechian-project-01a
- 19e38-77ab-5fc2-ce4f-6bc28b32b666
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Phantom of the Opera
 DTSTART;TZID=America/Los_Angeles:20261223T143000
 DTEND;TZID=America/Los_Angeles:20261223T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dc6-fa53-cd87-8621-6198176d5fab@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, December 23\, 2026 at 2:30 pm\n\nLocation: Academy
@@ -114,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:The Phantom of the Opera
 DTSTART;TZID=America/Los_Angeles:20261224T143000
 DTEND;TZID=America/Los_Angeles:20261224T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dc7-8b07-7267-4c98-34d50dfb4af1@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, December 24\, 2026 at 2:30 pm\n\nLocation: Academy 
@@ -140,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:Luca in 3D
 DTSTART;TZID=America/Los_Angeles:20261226T140000
 DTEND;TZID=America/Los_Angeles:20261226T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d98-6b68-53a1-93da-163e3c25e572@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, December 26\, 2026 at 2 pm\n\nLocation: Academy Mus
@@ -167,7 +106,7 @@ BEGIN:VEVENT
 SUMMARY:Prometheus in 3D
 DTSTART;TZID=America/Los_Angeles:20261226T193000
 DTEND;TZID=America/Los_Angeles:20261226T194500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d9d-90dc-93b3-919c-98404222d980@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, December 26\, 2026 at 7:30 pm\n\nLocation: Academy 
@@ -194,7 +133,7 @@ BEGIN:VEVENT
 SUMMARY:The Adventures of Tintin in 3D
 DTSTART;TZID=America/Los_Angeles:20261227T140000
 DTEND;TZID=America/Los_Angeles:20261227T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d99-6a60-40ec-1adc-55cf7e201a02@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, December 27\, 2026 at 2 pm\n\nLocation: Academy Museu
@@ -220,7 +159,7 @@ BEGIN:VEVENT
 SUMMARY:Dawn of the Planet of the Apes in 3D
 DTSTART;TZID=America/Los_Angeles:20261227T193000
 DTEND;TZID=America/Los_Angeles:20261227T194500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d9e-96b1-4b6e-e590-f2aea05c0339@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, December 27\, 2026 at 7:30 pm\n\nLocation: Academy Mu
@@ -249,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:The Pirates! Band of Misfits in 3D
 DTSTART;TZID=America/Los_Angeles:20261228T140000
 DTEND;TZID=America/Los_Angeles:20261228T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d9a-1135-2b7e-bfb2-fe154e2c2d4f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, December 28\, 2026 at 2 pm\n\nLocation: Academy Museu
@@ -275,7 +214,7 @@ BEGIN:VEVENT
 SUMMARY:Phantom of the Rue Morgue in 3D
 DTSTART;TZID=America/Los_Angeles:20261228T193000
 DTEND;TZID=America/Los_Angeles:20261228T194500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19da1-3c91-0c9e-2eb1-75368a2d0a58@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, December 28\, 2026 at 7:30 pm\n\nLocation: Academy Mu
@@ -300,7 +239,7 @@ BEGIN:VEVENT
 SUMMARY:The Young and Prodigious T.S. Spivet in 3D
 DTSTART;TZID=America/Los_Angeles:20261230T140000
 DTEND;TZID=America/Los_Angeles:20261230T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d9a-f4c4-6b91-ce47-f6c6ef97b28f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, December 30\, 2026 at 2 pm\n\nLocation: Academy Mu
@@ -330,7 +269,7 @@ BEGIN:VEVENT
 SUMMARY:Life of Pi in 3D
 DTSTART;TZID=America/Los_Angeles:20261230T193000
 DTEND;TZID=America/Los_Angeles:20261230T194500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19da1-d810-8c8b-1e0c-0caa488d7d69@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, December 30\, 2026 at 7:30 pm\n\nLocation: Academy
@@ -356,7 +295,7 @@ BEGIN:VEVENT
 SUMMARY:Inferno in 3D
 DTSTART;TZID=America/Los_Angeles:20261231T140000
 DTEND;TZID=America/Los_Angeles:20261231T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19da3-37a2-ba6b-9e1f-0b0bd459e06a@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, December 31\, 2026 at 2 pm\n\nLocation: Academy Mus
@@ -379,7 +318,7 @@ BEGIN:VEVENT
 SUMMARY:Kubo and the Two Strings in Dolby Vision
 DTSTART;TZID=America/Los_Angeles:20270102T110000
 DTEND;TZID=America/Los_Angeles:20270102T121500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d93-1c88-7514-0e9c-9c5fdf34d57b@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, January 2\, 2027 at 11 am\n\nLocation: Academy Muse
@@ -406,7 +345,7 @@ BEGIN:VEVENT
 SUMMARY:The Apartment in 4K
 DTSTART;TZID=America/Los_Angeles:20270102T193000
 DTEND;TZID=America/Los_Angeles:20270102T223000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e0a-520a-24ea-bbda-33f0a57925d9@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: John Mirisch and Richard Mirisch\n\nSaturday\, Janu
@@ -434,27 +373,27 @@ BEGIN:VEVENT
 SUMMARY:Phantom of the Paradise in 35mm
 DTSTART;TZID=America/Los_Angeles:20270103T140000
 DTEND;TZID=America/Los_Angeles:20270103T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e02-955c-c70e-0a90-6ac8ef19109f@academymuseum.org
 CATEGORIES:Screenings
-DESCRIPTION:In person: Sam Pressman\, CEO\, Pressman Film\n\nSunday\, Janu
- ary 3\, 2027 at 2 pm\n\nLocation: Academy Museum of Motion Pictures\n\nRun
- time: 1h 32m\n\nDIRECTED BY: Brian De Palma \nPRODUCED BY: Edward R. Pres
- sman \nWRITTEN BY: Brian De Palma \nWITH: Paul Williams\, William Finley
- \, Archie Hahn\, Jessica Harper\n1974 | 92 min | USA | Color | English | R
+DESCRIPTION:In person: Paul Williams\; Sam Pressman\, CEO\, Pressman Film
+ \n\nSunday\, January 3\, 2027 at 2 pm\n\nLocation: Academy Museum of Motio
+ n Pictures\n\nRuntime: 1h 32m\n\n1974 | 92 min | USA | Color | English | R
  ated R | 35mm | Print courtesy of the Edward R. Pressman Collection at t
- he Academy Film Archive\n\nType: Screenings\n\nWritten and directed by Bri
- an De Palma\, Phantom of the Paradise is a loving tribute to a horror clas
- sic\, revamped as a 70s rock ‘n’ roll musical. William Finley stars as
-  Winslow Leach\, an aspiring musician who is double-crossed by evil music 
- producer\, Swan (Paul Williams). After Leach is disfigured in an accident
- \, he creates a masked persona and terrorizes Swan’s new music club. Tho
- ugh Williams and George Aliceson Tipton were nominated for the film’s sc
- ore at the 47th Academy Awards\, the film was not a commercial or critical
-  hit at the time of its release\, but over the years\, De Palma’s vibran
- t take on a dark classic built up a dedicated following.\nThe Phantom’s 
- iconic mask\, worn by Finley in the film\, is on display in the Academy Mu
- seum exhibition The Horror Show.
+ he Academy Film Archive\nDIRECTED BY: Brian De Palma \nPRODUCED BY: Edwar
+ d R. Pressman \nWRITTEN BY: Brian De Palma \nWITH: Paul Williams\, Willi
+ am Finley\, Archie Hahn\, Jessica Harper\n\nType: Screenings\n\nWritten an
+ d directed by Brian De Palma\, Phantom of the Paradise is a loving tribute
+  to a horror classic\, revamped as a 70s rock ‘n’ roll musical. Willia
+ m Finley stars as Winslow Leach\, an aspiring musician who is double-cross
+ ed by evil music producer\, Swan (Paul Williams). After Leach is disfigure
+ d in an accident\, he creates a masked persona and terrorizes Swan’s new
+  music club. Though Williams and George Aliceson Tipton were nominated for
+  the film’s score at the 47th Academy Awards\, the film was not a commer
+ cial or critical hit at the time of its release\, but over the years\, De 
+ Palma’s vibrant take on a dark classic built up a dedicated following.\n
+ The Phantom’s iconic mask\, worn by Finley in the film\, is on display i
+ n the Academy Museum exhibition The Horror Show.
 LOCATION:Academy Museum of Motion Pictures
 URL:https://www.academymuseum.org/en/programs/detail/phantom-of-the-paradi
  se-01a19e02-955c-c70e-0a90-6ac8ef19109f
@@ -463,7 +402,7 @@ BEGIN:VEVENT
 SUMMARY:The Magnificent Seven in 4K
 DTSTART;TZID=America/Los_Angeles:20270103T183000
 DTEND;TZID=America/Los_Angeles:20270103T223000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e0b-5ed6-d7a2-377a-0493d9f03125@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Peter Bernstein\n\nSunday\, January 3\, 2027 at 6:3
@@ -487,7 +426,7 @@ BEGIN:VEVENT
 SUMMARY:Fiddler on the Roof in 35mm
 DTSTART;TZID=America/Los_Angeles:20270104T190000
 DTEND;TZID=America/Los_Angeles:20270104T223000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e0c-3088-577f-28a8-2d7ebe7f3b52@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, January 4\, 2027 at 7 pm\n\nLocation: Academy Museum 
@@ -512,7 +451,7 @@ BEGIN:VEVENT
 SUMMARY:The Pink Panther preceded by The Pink Phink
 DTSTART;TZID=America/Los_Angeles:20270110T183000
 DTEND;TZID=America/Los_Angeles:20270110T223000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e0e-ce0f-0462-18b3-6c26639b329e@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 10\, 2027 at 6:30 pm\n\nLocation: Academy Mus
@@ -531,7 +470,7 @@ BEGIN:VEVENT
 SUMMARY:The Cabinet of Dr. Caligari
 DTSTART;TZID=America/Los_Angeles:20270111T143000
 DTEND;TZID=America/Los_Angeles:20270111T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dc8-db25-c731-9985-1491553d7738@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, January 11\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -558,7 +497,7 @@ BEGIN:VEVENT
 SUMMARY:The Thomas Crown Affair in 4K
 DTSTART;TZID=America/Los_Angeles:20270111T193000
 DTEND;TZID=America/Los_Angeles:20270111T203000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e12-10cd-2e72-ef62-f4320686752e@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, January 11\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -584,7 +523,7 @@ BEGIN:VEVENT
 SUMMARY:The Cabinet of Dr. Caligari
 DTSTART;TZID=America/Los_Angeles:20270113T143000
 DTEND;TZID=America/Los_Angeles:20270113T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dc9-7b80-2924-9643-d840edffe857@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, January 13\, 2027 at 2:30 pm\n\nLocation: Academy 
@@ -611,7 +550,7 @@ BEGIN:VEVENT
 SUMMARY:Natural Born Killers in 35mm
 DTSTART;TZID=America/Los_Angeles:20270113T193000
 DTEND;TZID=America/Los_Angeles:20270113T223000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dab-a731-6e98-b2fe-ddf2136b0b0f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Cinematographers Branch\n\nWednesday\, January
@@ -641,7 +580,7 @@ SUMMARY:An Evening with a Wizard: Animation Visionary Mike Jittlov in Pers
  on
 DTSTART;TZID=America/Los_Angeles:20270114T193000
 DTEND;TZID=America/Los_Angeles:20270114T211500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e34-2b72-b7bd-0d6a-4e615d6acc86@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Mike Jittlov\n\nThursday\, January 14\, 2027 at 7:3
@@ -681,7 +620,7 @@ BEGIN:VEVENT
 SUMMARY:The Cabinet of Dr. Caligari
 DTSTART;TZID=America/Los_Angeles:20270115T143000
 DTEND;TZID=America/Los_Angeles:20270115T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dc9-fc74-1a0b-db82-8465c36a117f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, January 15\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -708,7 +647,7 @@ BEGIN:VEVENT
 SUMMARY:The Quatermass Xperiment with Quatermass 2
 DTSTART;TZID=America/Los_Angeles:20270115T193000
 DTEND;TZID=America/Los_Angeles:20270115T213000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e17-1f05-dcff-d17e-e33fce2e2c1a@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, January 15\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -732,7 +671,7 @@ BEGIN:VEVENT
 SUMMARY:Missing Link in Dolby Vision
 DTSTART;TZID=America/Los_Angeles:20270116T110000
 DTEND;TZID=America/Los_Angeles:20270116T121500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d94-7579-c916-d52e-f89b25634341@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, January 16\, 2027 at 11 am\n\nLocation: Academy Mus
@@ -759,7 +698,7 @@ BEGIN:VEVENT
 SUMMARY:West Side Story in 70mm
 DTSTART;TZID=America/Los_Angeles:20270116T143000
 DTEND;TZID=America/Los_Angeles:20270116T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19f00-0883-e436-73f8-7c187852a5e6@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: actor George Chakiris\n\nSaturday\, January 16\, 20
@@ -790,7 +729,7 @@ BEGIN:VEVENT
 SUMMARY:X The Unknown in 4K
 DTSTART;TZID=America/Los_Angeles:20270116T193000
 DTEND;TZID=America/Los_Angeles:20270116T213000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e1a-3c09-9dea-c6a3-2de06fc65fde@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, January 16\, 2027 at 7:30 pm\n\nLocation: Academy M
@@ -815,7 +754,7 @@ BEGIN:VEVENT
 SUMMARY:The Omen with screenwriter David Seltzer and Don Mancini
 DTSTART;TZID=America/Los_Angeles:20270117T140000
 DTEND;TZID=America/Los_Angeles:20270117T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e03-3370-4785-e620-a41f14ebfcb9@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: screenwriter David Seltzer and Don Mancini\n\nSunda
@@ -844,7 +783,7 @@ BEGIN:VEVENT
 SUMMARY:The Curse of Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270117T183000
 DTEND;TZID=America/Los_Angeles:20270117T203000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e1b-c8f8-2d2b-72a8-8ede6fe5fb5a@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 17\, 2027 at 6:30 pm\n\nLocation: Academy Mus
@@ -870,7 +809,7 @@ BEGIN:VEVENT
 SUMMARY:Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270118T143000
 DTEND;TZID=America/Los_Angeles:20270118T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dca-989c-abe4-e3d5-99a0d9a2aade@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, January 18\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -896,7 +835,7 @@ BEGIN:VEVENT
 SUMMARY:The Nanny
 DTSTART;TZID=America/Los_Angeles:20270118T193000
 DTEND;TZID=America/Los_Angeles:20270118T203000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e1c-a05e-d7dd-4b03-2e72b5dbbfe1@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, January 18\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -921,7 +860,7 @@ BEGIN:VEVENT
 SUMMARY:Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270120T143000
 DTEND;TZID=America/Los_Angeles:20270120T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dcb-1e7f-f0fb-bff8-d49cd323157c@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, January 20\, 2027 at 2:30 pm\n\nLocation: Academy 
@@ -947,7 +886,7 @@ BEGIN:VEVENT
 SUMMARY:Pennies from Heaven in 35mm
 DTSTART;TZID=America/Los_Angeles:20270120T193000
 DTEND;TZID=America/Los_Angeles:20270120T223000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dad-56bc-3f4b-2db9-3efd1fb39769@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Costume Designers Branch\n\nWednesday\, Januar
@@ -978,7 +917,7 @@ BEGIN:VEVENT
 SUMMARY:The Plague of the Zombies
 DTSTART;TZID=America/Los_Angeles:20270121T193000
 DTEND;TZID=America/Los_Angeles:20270121T203000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e1d-48a7-1c7a-891f-038260a17709@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, January 21\, 2027 at 7:30 pm\n\nLocation: Academy M
@@ -1000,7 +939,7 @@ BEGIN:VEVENT
 SUMMARY:Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270122T143000
 DTEND;TZID=America/Los_Angeles:20270122T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dcb-981e-1825-7662-86531e1c9e14@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, January 22\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -1026,7 +965,7 @@ BEGIN:VEVENT
 SUMMARY:Quatermass and the Pit (Five Million Years to Earth) in 35mm
 DTSTART;TZID=America/Los_Angeles:20270122T193000
 DTEND;TZID=America/Los_Angeles:20270122T203000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e1e-0c91-26be-5a26-99eda946eae7@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, January 22\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -1052,7 +991,7 @@ BEGIN:VEVENT
 SUMMARY:Coraline in Dolby Vision
 DTSTART;TZID=America/Los_Angeles:20270123T110000
 DTEND;TZID=America/Los_Angeles:20270123T121500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d95-19cb-daf2-7e74-71248ba9ca1f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, January 23\, 2027 at 11 am\n\nLocation: Academy Mus
@@ -1080,7 +1019,7 @@ BEGIN:VEVENT
 SUMMARY:In the Heat of the Night
 DTSTART;TZID=America/Los_Angeles:20270123T150000
 DTEND;TZID=America/Los_Angeles:20270123T163000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e14-2ad6-8ddc-1d3e-0edc3158c8be@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, January 23\, 2027 at 3 pm\n\nLocation: Academy Muse
@@ -1105,7 +1044,7 @@ BEGIN:VEVENT
 SUMMARY:Cabin Fever with Eli Roth
 DTSTART;TZID=America/Los_Angeles:20270123T193000
 DTEND;TZID=America/Los_Angeles:20270123T223000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e25-cc7e-84b3-63bc-4276bc8a6a52@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Eli Roth\n\nSaturday\, January 23\, 2027 at 7:30 pm
@@ -1137,7 +1076,7 @@ BEGIN:VEVENT
 SUMMARY:Poltergeist in 35mm
 DTSTART;TZID=America/Los_Angeles:20270124T140000
 DTEND;TZID=America/Los_Angeles:20270124T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e04-09cb-4dc3-6168-871b62370923@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 24\, 2027 at 2 pm\n\nLocation: Academy Museum
@@ -1167,7 +1106,7 @@ BEGIN:VEVENT
 SUMMARY:The Devil Rides Out (The Devil’s Bride)
 DTSTART;TZID=America/Los_Angeles:20270124T183000
 DTEND;TZID=America/Los_Angeles:20270124T203000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e1e-6355-8021-bdb2-a195d4941f2d@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 24\, 2027 at 6:30 pm\n\nLocation: Academy Mus
@@ -1193,7 +1132,7 @@ BEGIN:VEVENT
 SUMMARY:The Vampire Bat
 DTSTART;TZID=America/Los_Angeles:20270125T143000
 DTEND;TZID=America/Los_Angeles:20270125T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dcc-22ec-79b4-3db2-082f2d0db25b@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, January 25\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -1220,7 +1159,7 @@ BEGIN:VEVENT
 SUMMARY:The Vampire Bat
 DTSTART;TZID=America/Los_Angeles:20270127T143000
 DTEND;TZID=America/Los_Angeles:20270127T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dcc-8391-decf-849b-d6b8ddf7078f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, January 27\, 2027 at 2:30 pm\n\nLocation: Academy 
@@ -1247,7 +1186,7 @@ BEGIN:VEVENT
 SUMMARY:Thelma & Louise in 4K
 DTSTART;TZID=America/Los_Angeles:20270127T193000
 DTEND;TZID=America/Los_Angeles:20270127T223000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a1d20c-8d10-acf5-e809-aca63586c389@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Directors Branch\n\nWednesday\, January 27\, 2
@@ -1274,7 +1213,7 @@ BEGIN:VEVENT
 SUMMARY:The Vampire Lovers in 35mm
 DTSTART;TZID=America/Los_Angeles:20270128T193000
 DTEND;TZID=America/Los_Angeles:20270128T211500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e1f-8150-98be-3216-84566982157e@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, January 28\, 2027 at 7:30 pm\n\nLocation: Academy M
@@ -1300,7 +1239,7 @@ BEGIN:VEVENT
 SUMMARY:Gallery Spotlight: Cinematic Moodscape of Glow
 DTSTART;TZID=America/Los_Angeles:20270129T120000
 DTEND;TZID=America/Los_Angeles:20270129T133000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:019f24e5-5ac5-3985-fa8e-7eb6c995c113@academymuseum.org
 CATEGORIES:Conversations
 DESCRIPTION:Friday\, January 29\, 2027 at Noon\n\nLocation: Ted Mann Lower
@@ -1318,7 +1257,7 @@ BEGIN:VEVENT
 SUMMARY:The Vampire Bat
 DTSTART;TZID=America/Los_Angeles:20270129T143000
 DTEND;TZID=America/Los_Angeles:20270129T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dcd-1702-2ef2-300a-283debf566b6@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, January 29\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -1345,7 +1284,7 @@ BEGIN:VEVENT
 SUMMARY:The Legend of the 7 Golden Vampires (The 7 Brothers Meet Dracula)
 DTSTART;TZID=America/Los_Angeles:20270129T193000
 DTEND;TZID=America/Los_Angeles:20270129T211500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e20-1912-794b-9141-9160c0003a3d@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, January 29\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -1369,7 +1308,7 @@ BEGIN:VEVENT
 SUMMARY:ParaNorman
 DTSTART;TZID=America/Los_Angeles:20270130T110000
 DTEND;TZID=America/Los_Angeles:20270130T121500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d8f-204b-84fb-76e9-b92e496c9aa1@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Accessible screening\n\nSaturday\, January 30\, 2027 at 11 am
@@ -1398,7 +1337,7 @@ BEGIN:VEVENT
 SUMMARY:Captain Kronos: Vampire Hunter in 4K
 DTSTART;TZID=America/Los_Angeles:20270130T193000
 DTEND;TZID=America/Los_Angeles:20270130T211500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e20-8f9c-3fdd-c4b2-8780f68fb030@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, January 30\, 2027 at 7:30 pm\n\nLocation: Academy M
@@ -1423,7 +1362,7 @@ BEGIN:VEVENT
 SUMMARY:Misery in 35mm
 DTSTART;TZID=America/Los_Angeles:20270131T140000
 DTEND;TZID=America/Los_Angeles:20270131T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e04-abf8-ab11-db49-e70b7005f1b0@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 31\, 2027 at 2 pm\n\nLocation: Academy Museum
@@ -1452,7 +1391,7 @@ BEGIN:VEVENT
 SUMMARY:The Great Escape in 4K
 DTSTART;TZID=America/Los_Angeles:20270131T183000
 DTEND;TZID=America/Los_Angeles:20270131T213000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19f03-35a2-d3b0-5a81-751357f001dd@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, January 31\, 2027 at 6:30 pm\n\nLocation: Academy Mus
@@ -1478,7 +1417,7 @@ BEGIN:VEVENT
 SUMMARY:Dr. Jekyll and Mr. Hyde
 DTSTART;TZID=America/Los_Angeles:20270201T143000
 DTEND;TZID=America/Los_Angeles:20270201T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dcd-fd4f-501c-5b3a-6c6ae5010888@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 1\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -1504,7 +1443,7 @@ BEGIN:VEVENT
 SUMMARY:Dr. Jekyll and Mr. Hyde
 DTSTART;TZID=America/Los_Angeles:20270203T143000
 DTEND;TZID=America/Los_Angeles:20270203T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dcf-fc1b-5386-ef57-30c9a56ddec9@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, February 3\, 2027 at 2:30 pm\n\nLocation: Academy 
@@ -1530,7 +1469,7 @@ BEGIN:VEVENT
 SUMMARY:Crumb
 DTSTART;TZID=America/Los_Angeles:20270203T193000
 DTEND;TZID=America/Los_Angeles:20270203T223000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19db2-05c0-08e5-c029-c88616181db7@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Documentary Branch\n\nWednesday\, February 3\,
@@ -1555,22 +1494,23 @@ BEGIN:VEVENT
 SUMMARY:Bessie
 DTSTART;TZID=America/Los_Angeles:20270204T193000
 DTEND;TZID=America/Los_Angeles:20270204T213000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e03-31be-d223-04cd-00e7f4100b83@academymuseum.org
 CATEGORIES:Screenings
-DESCRIPTION:Thursday\, February 4\, 2027 at 7:30 pm\n\nLocation: Academy M
- useum of Motion Pictures\n\nRuntime: 1h 55m\n\n2015 | 115 min| USA | Color
-  | English | TV-MA | DCP \nDIRECTED BY: Dee Rees \nPRODUCED BY: Ron Schm
- idt \nWRITTEN BY: Dee Rees\, Christopher Cleveland\, and Bettina Gilois 
- \nSTORY BY: Dee Rees\, Horton Foote \nWITH: Queen Latifah\, Mo’Nique\, 
- Michael Kenneth Williams\, Khandi Alexander\n\nType: Screenings\n\nBessie 
- chronicles the life and sexual explorations of famed singer Bessie Smith (
- Queen Latifah)\, from meager yet wistful beginnings to her reign as the Em
- press of the Blues. Audiences are transported to the heart and hustle of t
- he Harlem Renaissance\, giving a peek into the harsh economic and interper
- sonal realities of a life in show business during the early 20th century. 
- In a time when striving for sexual autonomy as a Black queer woman could m
- ean unemployment\, or\, worse\, death\, Smith stands out as a pioneer.
+DESCRIPTION:In person: guest programmer Joy Brunson\n\nThursday\, February
+  4\, 2027 at 7:30 pm\n\nLocation: Academy Museum of Motion Pictures\n\nRun
+ time: 1h 55m\n\n2015 | 115 min| USA | Color | English | TV-MA | DCP \nDIR
+ ECTED BY: Dee Rees \nPRODUCED BY: Ron Schmidt \nWRITTEN BY: Dee Rees\, C
+ hristopher Cleveland\, and Bettina Gilois \nSTORY BY: Dee Rees\, Horton F
+ oote \nWITH: Queen Latifah\, Mo’Nique\, Michael Kenneth Williams\, Khan
+ di Alexander\n\nType: Screenings\n\nBessie chronicles the life and sexual 
+ explorations of famed singer Bessie Smith (Queen Latifah)\, from meager ye
+ t wistful beginnings to her reign as the Empress of the Blues. Audiences a
+ re transported to the heart and hustle of the Harlem Renaissance\, giving 
+ a peek into the harsh economic and interpersonal realities of a life in sh
+ ow business during the early 20th century. In a time when striving for sex
+ ual autonomy as a Black queer woman could mean unemployment\, or\, worse\,
+  death\, Smith stands out as a pioneer.
 LOCATION:Academy Museum of Motion Pictures
 URL:https://www.academymuseum.org/en/programs/detail/bessie-01a19e03-31be-
  d223-04cd-00e7f4100b83
@@ -1579,7 +1519,7 @@ BEGIN:VEVENT
 SUMMARY:Dr. Jekyll and Mr. Hyde
 DTSTART;TZID=America/Los_Angeles:20270205T143000
 DTEND;TZID=America/Los_Angeles:20270205T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dd0-8c21-2d4f-9a39-d1eb714ffe6d@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 5\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -1605,7 +1545,7 @@ BEGIN:VEVENT
 SUMMARY:Rafiki
 DTSTART;TZID=America/Los_Angeles:20270205T193000
 DTEND;TZID=America/Los_Angeles:20270205T213000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e04-5026-8ba9-8f42-2e2fd93a9846@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 5\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -1630,7 +1570,7 @@ BEGIN:VEVENT
 SUMMARY:The Boxtrolls in Dolby Vision
 DTSTART;TZID=America/Los_Angeles:20270206T110000
 DTEND;TZID=America/Los_Angeles:20270206T121500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d95-e441-f846-1481-ff49ef2613ac@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, February 6\, 2027 at 11 am\n\nLocation: Academy Mus
@@ -1660,7 +1600,7 @@ SUMMARY:Veteran + Veteran 2: I\, The Executioner with Ryoo Seung-wan and J
  ung Hae In
 DTSTART;TZID=America/Los_Angeles:20270206T140000
 DTEND;TZID=America/Los_Angeles:20270206T163000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a1ada0-a2f7-9f07-8944-e65159397a4a@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Ryoo Seung-wan and Jung Hae In\n\nSaturday\, Februa
@@ -1696,7 +1636,7 @@ BEGIN:VEVENT
 SUMMARY:Black Horror Stories
 DTSTART;TZID=America/Los_Angeles:20270206T150000
 DTEND;TZID=America/Los_Angeles:20270206T163000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a1a397-d280-07b4-b0a9-8bf8657e9c03@academymuseum.org
 CATEGORIES:Conversations
 DESCRIPTION:Writer/director Rusty Cundieff and author/producer Tananarive 
@@ -1721,33 +1661,35 @@ BEGIN:VEVENT
 SUMMARY:Shorts Night #1: In a Sapphic Afrofuture
 DTSTART;TZID=America/Los_Angeles:20270206T193000
 DTEND;TZID=America/Los_Angeles:20270206T213000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e05-0165-88b1-be3e-3e402edb80df@academymuseum.org
 CATEGORIES:Screenings
-DESCRIPTION:Saturday\, February 6\, 2027 at 7:30 pm\n\nLocation: Academy M
- useum of Motion Pictures\n\nRuntime: 28m\n\nOdds and Ends \n1993 | 28 min
-  | USA | Color | English \nDIRECTED/WRITTEN BY: Michelle Parkerson \nPRO
- DUCED BY: Gail Choice \nWITH: Latanya West\, Cynthia L. James\, Cora Lee 
- Day \nMercury Afrograde \n2020 | 11 min | USA | Color | English \nDIREC
- TED/WRITTEN BY: Blanche Akonchong\nPRODUCED BY: Nora Bode\, Blanche Akonch
- ong \nWITH: Blanche Akonchong\, Jordan-Amanda Hall\, Charisma Glasper \n
- Seek No Favor \n2025 | 12 min | USA | Color | English \nDIRECTED BY: Ell
- e Clay & Leilah Weinraub \nPRODUCED BY:  Christopher Dagostino\, Leilah 
- Weinraub\, Rachel Walden \nWRITTEN BY: Elle Clay \nWITH: Ajani Russell\,
-  Renee Harrison\, Jonny-James Kajoba\, Liris Crosse \nWonders \n2023 | 1
- 6 min | USA | Color | English \nDIRECTED/WRITTEN BY: Huriyyah Muhammad 
- \nPRODUCED BY: Okema Moore\, Snyder Derival \nWITH: Rene Henry\, Mia del 
- Giudice\, Agglaia Mutoola Rigopoulos\, Adriane Lenox\n\nType: Screenings\n
- \nIn Michelle Parkerson’s Odds and Ends (1993)\, Black lesbian warriors 
- battle racial and gender bias in a galactic conflict that threatens to des
- troy their way of life. Blanche Akonchong’s Mercury Afrograde (2020) tel
- ls the story of an African family unexpectedly forced to reckon with thei
- r deepest secrets coming to light on an auspicious night. Written by Elle
-  Clay and co-directed alongside Leila Weinraub (The Shakedown\, 2018)\, Se
- ek No Favor (2025) is the story of a Black lesbian crime-fighting vigilant
- e on a mission to rescue a hair weave from a beauty-tech gang. In director
-  Huriyyah Muhammad’s Wonders (2023)\, two young moms' financial stabilit
- y might lie with an unexpected gift bestowed upon their toddlers.
+DESCRIPTION:In person: guest programmer Joy Brunson and filmmakers Blanche
+  Enaka\, Elle Clay\, and Leilah Weinraub.\n\nSaturday\, February 6\, 2027 
+ at 7:30 pm\n\nLocation: Academy Museum of Motion Pictures\n\nRuntime: 28m
+ \n\nOdds and Ends \n1993 | 28 min | USA | Color | English \nDIRECTED/WRI
+ TTEN BY: Michelle Parkerson \nPRODUCED BY: Gail Choice \nWITH: Latanya W
+ est\, Cynthia L. James\, Cora Lee Day \nMercury Afrograde \n2020 | 11 mi
+ n | USA | Color | English \nDIRECTED/WRITTEN BY: Blanche Enaka\nPRODUCED 
+ BY: Nora Bode\, Blanche Enaka \nWITH: Blanche Enaka\, Jordan-Amanda Hall
+ \, Charisma Glasper \nSeek No Favor \n2025 | 12 min | USA | Color | Engl
+ ish \nDIRECTED BY: Elle Clay & Leilah Weinraub \nPRODUCED BY: Christoph
+ er Dagostino\, Leilah Weinraub\, Rachel Walden \nWRITTEN BY: Elle Clay 
+ \nWITH: Ajani Russell\, Renee Harrison\, Jonny-James Kajoba\, Liris Crosse
+  \nWonders \n2023 | 16 min | USA | Color | English \nDIRECTED/WRITTEN B
+ Y: Huriyyah Muhammad \nPRODUCED BY: Okema Moore\, Snyder Derival \nWITH:
+  Rene Henry\, Mia del Giudice\, Agglaia Mutoola Rigopoulos\, Adriane Lenox
+ \n\nType: Screenings\n\nIn Michelle Parkerson’s Odds and Ends (1993)\, B
+ lack lesbian warriors battle racial and gender bias in a galactic conflict
+  that threatens to destroy their way of life. Blanche Enaka's Mercury Afro
+ grade (2020) tells the story of an African family unexpectedly forced to 
+ reckon with their deepest secrets coming to light on an auspicious night.
+  Written by Elle Clay and co-directed alongside Leila Weinraub (The Shaked
+ own\, 2018)\, Seek No Favor (2025) is the story of a Black lesbian crime-f
+ ighting vigilante on a mission to rescue a hair weave from a beauty-tech g
+ ang. In director Huriyyah Muhammad’s Wonders (2023)\, two young moms' fi
+ nancial stability might lie with an unexpected gift bestowed upon their to
+ ddlers.
 LOCATION:Academy Museum of Motion Pictures
 URL:https://www.academymuseum.org/en/programs/detail/shorts-night-1-in-a-s
  apphic-afrofuture-01a19e05-0165-88b1-be3e-3e402edb80df
@@ -1756,7 +1698,7 @@ BEGIN:VEVENT
 SUMMARY:The Silence of the Lambs in 35mm
 DTSTART;TZID=America/Los_Angeles:20270207T140000
 DTEND;TZID=America/Los_Angeles:20270207T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e05-3cd2-cc12-b46f-9806c5e83522@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Introduction by Jodie Foster\n\nSunday\, February 7\, 2027 at 
@@ -1788,7 +1730,7 @@ BEGIN:VEVENT
 SUMMARY:Bride of Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270208T143000
 DTEND;TZID=America/Los_Angeles:20270208T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dd1-70e7-81aa-2a51-beb16875b05b@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 8\, 2027 at 2:30 pm\n\nLocation: Academy Mus
@@ -1814,7 +1756,7 @@ BEGIN:VEVENT
 SUMMARY:Dreams in Nightmares
 DTSTART;TZID=America/Los_Angeles:20270208T193000
 DTEND;TZID=America/Los_Angeles:20270208T213000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e06-18ae-b426-6677-a432f50563cc@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 8\, 2027 at 7:30 pm\n\nLocation: Academy Mus
@@ -1837,7 +1779,7 @@ BEGIN:VEVENT
 SUMMARY:Midnight Run in 35mm
 DTSTART;TZID=America/Los_Angeles:20270210T193000
 DTEND;TZID=America/Los_Angeles:20270210T223000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19db2-a282-77cb-9f63-10c8424090ce@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Executives Branch\n\nWednesday\, February 10\,
@@ -1865,23 +1807,23 @@ BEGIN:VEVENT
 SUMMARY:Stranger Inside
 DTSTART;TZID=America/Los_Angeles:20270211T193000
 DTEND;TZID=America/Los_Angeles:20270211T213000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e06-c8a1-c1cf-b147-cc1ed3ec3ad2@academymuseum.org
 CATEGORIES:Screenings
-DESCRIPTION:In person: Dr. Ellen C. Scott\, scholar and associate professo
- r\, UCLA\n\nThursday\, February 11\, 2027 at 7:30 pm\n\nLocation: Academy 
- Museum of Motion Pictures\n\nRuntime: 1h 37m\n\n2001 | 97 min | USA | Colo
- r | English | DCP \nDIRECTED BY: Cheryl Dunye \nWRITTEN BY: Catherine Cr
- ouch\, Cheryl Dunye \nPRODUCED BY: Effie Brown\, Jim McKay\, Michael Stip
- e \nWITH: Yolanda Ross\, Davenia McFadden\, Ella Joyce\n\nType: Screening
- s\n\nCheryl Dunye’s Stranger Inside taps into the fragile dynamics of a 
- mother-daughter relationship in danger of breaking before it can bond. Tre
- asure (Yolanda Ross)\, a young lesbian inmate on the verge of freedom\, ch
- ooses to re-offend in hopes of re-connecting with her incarcerated mother
- \, Brownie (Davenia McFadden). But Treasure soon learns that\, in prison\,
-  a family means more than just DNA. Eager to prove herself to her demandin
- g mother and her resentful lovers\, Treasure must figure out the hard way 
- if love is worth the fight.
+DESCRIPTION:In person: guest programmer Joy Brunson and Dr. Ellen C. Scott
+ \, scholar and associate professor\, UCLA\n\nThursday\, February 11\, 2027
+  at 7:30 pm\n\nLocation: Academy Museum of Motion Pictures\n\nRuntime: 1h 
+ 37m\n\n2001 | 97 min | USA | Color | English | DCP \nDIRECTED BY: Cheryl 
+ Dunye \nWRITTEN BY: Catherine Crouch\, Cheryl Dunye \nPRODUCED BY: Effie
+  Brown\, Jim McKay\, Michael Stipe \nWITH: Yolanda Ross\, Davenia McFadde
+ n\, Ella Joyce\n\nType: Screenings\n\nCheryl Dunye’s Stranger Inside tap
+ s into the fragile dynamics of a mother-daughter relationship in danger of
+  breaking before it can bond. Treasure (Yolanda Ross)\, a young lesbian in
+ mate on the verge of freedom\, chooses to re-offend in hopes of re-connect
+ ing with her incarcerated mother\, Brownie (Davenia McFadden). But Treasur
+ e soon learns that\, in prison\, a family means more than just DNA. Eager 
+ to prove herself to her demanding mother and her resentful lovers\, Treasu
+ re must figure out the hard way if love is worth the fight.
 LOCATION:Academy Museum of Motion Pictures
 URL:https://www.academymuseum.org/en/programs/detail/stranger-inside-01a19
  e06-c8a1-c1cf-b147-cc1ed3ec3ad2
@@ -1890,7 +1832,7 @@ BEGIN:VEVENT
 SUMMARY:Bride of Frankenstein in 4K
 DTSTART;TZID=America/Los_Angeles:20270212T143000
 DTEND;TZID=America/Los_Angeles:20270212T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dd2-678a-7bbf-ccad-84b0cd7d317a@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 12\, 2027 at 2:30 pm\n\nLocation: Academy Mu
@@ -1916,7 +1858,7 @@ BEGIN:VEVENT
 SUMMARY:Kubo and the Two Strings in Dolby Vision
 DTSTART;TZID=America/Los_Angeles:20270213T110000
 DTEND;TZID=America/Los_Angeles:20270213T121500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d96-5b77-cd07-18f9-1cb464ef05b5@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, February 13\, 2027 at 11 am\n\nLocation: Academy Mu
@@ -1944,31 +1886,32 @@ BEGIN:VEVENT
 SUMMARY:Shorts Night #2: On Becoming
 DTSTART;TZID=America/Los_Angeles:20270213T193000
 DTEND;TZID=America/Los_Angeles:20270213T213000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e07-bc95-51a7-26eb-594f3fcfa9bb@academymuseum.org
 CATEGORIES:Screenings
-DESCRIPTION:Saturday\, February 13\, 2027 at 7:30 pm\n\nLocation: Academy 
- Museum of Motion Pictures\n\nRuntime: 16m\n\nRainbow Girls \n2025 | 16 mi
- n | USA | Color | English \nDIRECTED/WRITTEN BY: Nana Duffuor \nPRODUCED
-  BY: Raman Nimmala \nWITH: Jai Stephenson\, Sis Thee Doll\, Céline Jacks
- on\, Nava Mau \n2 Dollars \n2020 | 15 min | USA | Color | English \nWRI
- TTEN/DIRECTED BY: Robin Cloud\nPRODUCED BY: Jordan Tyner\, Tara Donovan 
- \nWITH: Gabrielle Maiden\, Karissa Lee Staples\, Naomi Mack \nPure \n202
- 1 | 13 min | USA | Color | English \nWRITTEN BY/ DIRECTED BY: Natalie Jas
- mine Harris \nPRODUCED BY: Alexyss Robinson\, Amanda Gordon\, Natalie Jas
- mine Harris \nWITH: Mikayla LaShae Bartholomew\, Jacob Daniel Smith\, Jos
- ca Moore \nHow Not to Date While Trans \n2022 | 13 min | USA | Color | E
- nglish \nDIRECTED/WRITTEN BY: Nyala Moon \nPRODUCED BY: Eileen Makak\, C
- hien-Yu Wang \nWITH: Nyala Moon\, Joshua Gray\, Matthew Taylor Zuniga\n\n
- Type: Screenings\n\nInspired by true events\, Nana Duffuor’s Rainbow Gir
- ls (2025) tells the story of Black trans youth who fight crushing gentrifi
- cation by robbing high-end clothing stores in their native San Francisco. 
- Robin Cloud directs 2 Dollars (2020)\, a comedic dreamscape following a no
- n-binary artist who has a workplace crash-out. Natalie Jasmine Harris’s 
- Pure (2021) explores the risks of same-sex attraction in a traditional Sou
- thern Black cotillion world. In Nayla Moon’s How Not to Date While Trans
-  (2022)\, a trans woman confesses the realities of trying to find love whi
- le also finding herself.
+DESCRIPTION:In person: filmmaker Robin Cloud and guest programmer Joy Brun
+ son\n\nSaturday\, February 13\, 2027 at 7:30 pm\n\nLocation: Academy Museu
+ m of Motion Pictures\n\nRuntime: 16m\n\nRainbow Girls \n2025 | 16 min | U
+ SA | Color | English \nDIRECTED/WRITTEN BY: Nana Duffuor \nPRODUCED BY: 
+ Raman Nimmala \nWITH: Jai Stephenson\, Sis Thee Doll\, Céline Jackson\, 
+ Nava Mau \n2 Dollars \n2020 | 15 min | USA | Color | English \nWRITTEN/
+ DIRECTED BY: Robin Cloud\nPRODUCED BY: Jordan Tyner\, Tara Donovan \nWITH
+ : Gabrielle Maiden\, Karissa Lee Staples\, Naomi Mack \nPure \n2021 | 13
+  min | USA | Color | English \nWRITTEN BY/ DIRECTED BY: Natalie Jasmine H
+ arris \nPRODUCED BY: Alexyss Robinson\, Amanda Gordon\, Natalie Jasmine H
+ arris \nWITH: Mikayla LaShae Bartholomew\, Jacob Daniel Smith\, Josca Moo
+ re \nHow Not to Date While Trans \n2022 | 13 min | USA | Color | English
+  \nDIRECTED/WRITTEN BY: Nyala Moon \nPRODUCED BY: Eileen Makak\, Chien-Y
+ u Wang \nWITH: Nyala Moon\, Joshua Gray\, Matthew Taylor Zuniga\n\nType: 
+ Screenings\n\nInspired by true events\, Nana Duffuor’s Rainbow Girls (20
+ 25) tells the story of Black trans youth who fight crushing gentrification
+  by robbing high-end clothing stores in their native San Francisco. Robin 
+ Cloud directs 2 Dollars (2020)\, a comedic dreamscape following a non-bina
+ ry artist who has a workplace crash-out. Natalie Jasmine Harris’s Pure (
+ 2021) explores the risks of same-sex attraction in a traditional Southern 
+ Black cotillion world. In Nayla Moon’s How Not to Date While Trans (2022
+ )\, a trans woman confesses the realities of trying to find love while als
+ o finding herself.
 LOCATION:Academy Museum of Motion Pictures
 URL:https://www.academymuseum.org/en/programs/detail/shorts-night-2-on-bec
  oming-01a19e07-bc95-51a7-26eb-594f3fcfa9bb
@@ -1977,7 +1920,7 @@ BEGIN:VEVENT
 SUMMARY:Bram Stoker’s Dracula in 4K
 DTSTART;TZID=America/Los_Angeles:20270214T140000
 DTEND;TZID=America/Los_Angeles:20270214T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e05-d5b9-ef27-8593-93bb42596147@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, February 14\, 2027 at 2 pm\n\nLocation: Academy Museu
@@ -2004,7 +1947,7 @@ BEGIN:VEVENT
 SUMMARY:Black Burns Fast
 DTSTART;TZID=America/Los_Angeles:20270214T183000
 DTEND;TZID=America/Los_Angeles:20270214T213000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e08-e5aa-fadb-bc35-6d2161dac15d@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, February 14\, 2027 at 6:30 pm\n\nLocation: Academy Mu
@@ -2029,7 +1972,7 @@ BEGIN:VEVENT
 SUMMARY:Murders in the Rue Morgue
 DTSTART;TZID=America/Los_Angeles:20270215T143000
 DTEND;TZID=America/Los_Angeles:20270215T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dd3-15bd-643a-9b60-3e7c97d59b48@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 15\, 2027 at 2:30 pm\n\nLocation: Academy Mu
@@ -2055,24 +1998,24 @@ BEGIN:VEVENT
 SUMMARY:Pariah
 DTSTART;TZID=America/Los_Angeles:20270215T193000
 DTEND;TZID=America/Los_Angeles:20270215T213000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e08-63f9-65b4-513f-2296ed9fe8ef@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Dr. Philana Payton\, scholar and assistant professo
- r\, UC Irvine\; and Sophia Nahli Allison\, filmmaker\n\nMonday\, February 
- 15\, 2027 at 7:30 pm\n\nLocation: Academy Museum of Motion Pictures\n\nRun
- time: 1h 26m\n\n2011 | 86 min | USA | Color | English | Rated R | DCP \nD
- IRECTED/WRITTEN BY: Dee Rees \nPRODUCED BY: Nekisa Cooper \nWITH: Adeper
- o Oduye\, Kim Wayans\, Aasha Davis\, Pernell Walker\n\nType: Screenings\n
- \nA visceral and heartbreaking story\, Dee Rees’s Pariah provides a visu
- al language for a raw\, Black\, queer\, coming-of-age experience. Alike (A
- depero Oduye) is a 17-year-old growing up in Brooklyn with her family\, in
- cluding her zealous Christian mother\, Audrey (Kim Wayans). Unlike her mas
- c-presenting friend Laura (Pernell Walker)\, Alike struggles to embrace he
- r budding desires to be with women\, trying and failing to balance who she
-  wants to be and who she must present to the world. When she’s pushed to
-  befriend the churchgoing Bina (Aasha Davis)\, Alike is torn between sexua
- l attraction and pleasing others.
+ r\, UC Irvine\; Sophia Nahli Allison\, filmmaker\; and guest programmer Jo
+ y Brunson\n\nMonday\, February 15\, 2027 at 7:30 pm\n\nLocation: Academy M
+ useum of Motion Pictures\n\nRuntime: 1h 26m\n\n2011 | 86 min | USA | Color
+  | English | Rated R | DCP \nDIRECTED/WRITTEN BY: Dee Rees \nPRODUCED BY
+ : Nekisa Cooper \nWITH: Adepero Oduye\, Kim Wayans\, Aasha Davis\, Pernel
+ l Walker\n\nType: Screenings\n\nA visceral and heartbreaking story\, Dee R
+ ees’s Pariah provides a visual language for a raw\, Black\, queer\, comi
+ ng-of-age experience. Alike (Adepero Oduye) is a 17-year-old growing up in
+  Brooklyn with her family\, including her zealous Christian mother\, Audre
+ y (Kim Wayans). Unlike her masc-presenting friend Laura (Pernell Walker)\,
+  Alike struggles to embrace her budding desires to be with women\, trying 
+ and failing to balance who she wants to be and who she must present to the
+  world. When she’s pushed to befriend the churchgoing Bina (Aasha Davis)
+ \, Alike is torn between sexual attraction and pleasing others.
 LOCATION:Academy Museum of Motion Pictures
 URL:https://www.academymuseum.org/en/programs/detail/pariah-01a19e08-63f9-
  65b4-513f-2296ed9fe8ef
@@ -2081,7 +2024,7 @@ BEGIN:VEVENT
 SUMMARY:Murders in the Rue Morgue
 DTSTART;TZID=America/Los_Angeles:20270217T143000
 DTEND;TZID=America/Los_Angeles:20270217T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dd3-843c-6329-6847-20b3487aa6dd@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Wednesday\, February 17\, 2027 at 2:30 pm\n\nLocation: Academy
@@ -2107,7 +2050,7 @@ BEGIN:VEVENT
 SUMMARY:Brokeback Mountain in 35mm
 DTSTART;TZID=America/Los_Angeles:20270217T193000
 DTEND;TZID=America/Los_Angeles:20270217T223000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19db3-63da-861d-2343-67bb7b84fb2b@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Film Editors Branch\n\nWednesday\, February 17
@@ -2137,7 +2080,7 @@ BEGIN:VEVENT
 SUMMARY:The Pornographers in 4K
 DTSTART;TZID=America/Los_Angeles:20270218T193000
 DTEND;TZID=America/Los_Angeles:20270218T211500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19f04-45e7-b9ca-909a-c1403adc1f35@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, February 18\, 2027 at 7:30 pm\n\nLocation: Academy 
@@ -2169,7 +2112,7 @@ BEGIN:VEVENT
 SUMMARY:Murders in the Rue Morgue
 DTSTART;TZID=America/Los_Angeles:20270219T143000
 DTEND;TZID=America/Los_Angeles:20270219T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dd4-2c5a-9dec-4c2f-9a8549eaf743@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 19\, 2027 at 2:30 pm\n\nLocation: Academy Mu
@@ -2195,7 +2138,7 @@ BEGIN:VEVENT
 SUMMARY:Intentions of Murder in 4K
 DTSTART;TZID=America/Los_Angeles:20270219T193000
 DTEND;TZID=America/Los_Angeles:20270219T211500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19f05-826e-f22f-79f8-25344fe87256@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 19\, 2027 at 7:30 pm\n\nLocation: Academy Mu
@@ -2221,7 +2164,7 @@ BEGIN:VEVENT
 SUMMARY:Missing Link in Dolby Vision
 DTSTART;TZID=America/Los_Angeles:20270220T110000
 DTEND;TZID=America/Los_Angeles:20270220T121500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19d96-ec21-82d3-d630-c1a140f02f96@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, February 20\, 2027 at 11 am\n\nLocation: Academy Mu
@@ -2248,7 +2191,7 @@ BEGIN:VEVENT
 SUMMARY:The Insect Woman in 4K
 DTSTART;TZID=America/Los_Angeles:20270220T143000
 DTEND;TZID=America/Los_Angeles:20270220T163000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19f0a-920d-44ec-889f-14cba7765e7d@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Saturday\, February 20\, 2027 at 2:30 pm\n\nLocation: Academy 
@@ -2279,7 +2222,7 @@ BEGIN:VEVENT
 SUMMARY:Sinners in 70mm
 DTSTART;TZID=America/Los_Angeles:20270221T140000
 DTEND;TZID=America/Los_Angeles:20270221T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e06-93e6-8d96-8746-3e1f20c3fd0b@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, February 21\, 2027 at 2 pm\n\nLocation: Academy Museu
@@ -2307,7 +2250,7 @@ BEGIN:VEVENT
 SUMMARY:A Man Vanishes
 DTSTART;TZID=America/Los_Angeles:20270221T183000
 DTEND;TZID=America/Los_Angeles:20270221T211500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19f06-4a08-484a-fad3-117eb8ff0fa1@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, February 21\, 2027 at 6:30 pm\n\nLocation: Academy Mu
@@ -2332,7 +2275,7 @@ BEGIN:VEVENT
 SUMMARY:Dracula in 4K
 DTSTART;TZID=America/Los_Angeles:20270222T143000
 DTEND;TZID=America/Los_Angeles:20270222T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dd5-18b7-50ea-a4c5-ed9626e40b6c@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 22\, 2027 at 2:30 pm\n\nLocation: Academy Mu
@@ -2357,7 +2300,7 @@ BEGIN:VEVENT
 SUMMARY:Vengeance Is Mine in 35mm
 DTSTART;TZID=America/Los_Angeles:20270222T193000
 DTEND;TZID=America/Los_Angeles:20270222T211500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19f07-31b5-2120-8fb6-4e3b13c0562f@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Monday\, February 22\, 2027 at 7:30 pm\n\nLocation: Academy Mu
@@ -2383,7 +2326,7 @@ BEGIN:VEVENT
 SUMMARY:Blade Runner: The Final Cut in 4K
 DTSTART;TZID=America/Los_Angeles:20270224T193000
 DTEND;TZID=America/Los_Angeles:20270224T223000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19db4-09d4-853c-c06c-6df0960c07a6@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Selected by the Makeup Artists and Hairstylists Branch\nIn per
@@ -2416,7 +2359,7 @@ BEGIN:VEVENT
 SUMMARY:Dracula in 4K
 DTSTART;TZID=America/Los_Angeles:20270225T143000
 DTEND;TZID=America/Los_Angeles:20270225T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dd5-7f3b-d42a-759d-0e2135babad3@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, February 25\, 2027 at 2:30 pm\n\nLocation: Academy 
@@ -2441,7 +2384,7 @@ BEGIN:VEVENT
 SUMMARY:Profound Desire of the Gods in 4K
 DTSTART;TZID=America/Los_Angeles:20270225T193000
 DTEND;TZID=America/Los_Angeles:20270225T211500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19f07-ac1f-eb14-446a-c25b32cdaee1@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Thursday\, February 25\, 2027 at 7:30 pm\n\nLocation: Academy 
@@ -2467,7 +2410,7 @@ BEGIN:VEVENT
 SUMMARY:Gallery Spotlight: Archiving the Life of Marilyn Monroe
 DTSTART;TZID=America/Los_Angeles:20270226T120000
 DTEND;TZID=America/Los_Angeles:20270226T130000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a1a39c-5b38-bf07-3f7f-bd0e8ddb3bc5@academymuseum.org
 CATEGORIES:Conversations
 DESCRIPTION:Marilyn Monroe scholar and collector Scott Fortner offers an i
@@ -2492,7 +2435,7 @@ BEGIN:VEVENT
 SUMMARY:Dracula in 4K
 DTSTART;TZID=America/Los_Angeles:20270226T143000
 DTEND;TZID=America/Los_Angeles:20270226T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19dd5-df8f-182e-ef82-f2b400fea2fe@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 26\, 2027 at 2:30 pm\n\nLocation: Academy Mu
@@ -2517,7 +2460,7 @@ BEGIN:VEVENT
 SUMMARY:The Ballad of Narayama
 DTSTART;TZID=America/Los_Angeles:20270226T193000
 DTEND;TZID=America/Los_Angeles:20270226T211500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19f08-695b-02b3-bfb7-ec714ef15f1c@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Friday\, February 26\, 2027 at 7:30 pm\n\nLocation: Academy Mu
@@ -2545,7 +2488,7 @@ BEGIN:VEVENT
 SUMMARY:Coraline
 DTSTART;TZID=America/Los_Angeles:20270227T110000
 DTEND;TZID=America/Los_Angeles:20270227T121500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19f09-b5f0-6995-5d83-812303cb3070@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Accessible screening\n\nSaturday\, February 27\, 2027 at 11 am
@@ -2576,7 +2519,7 @@ BEGIN:VEVENT
 SUMMARY:Nitrate Kisses
 DTSTART;TZID=America/Los_Angeles:20270227T150000
 DTEND;TZID=America/Los_Angeles:20270227T163000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a257d8-5bb2-35f0-ea49-c0c4edfedadf@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:In person: Florrie Burke\nNew restoration\n\nSaturday\, Februa
@@ -2618,7 +2561,7 @@ BEGIN:VEVENT
 SUMMARY:A Quiet Place in DolbyVision
 DTSTART;TZID=America/Los_Angeles:20270228T140000
 DTEND;TZID=America/Los_Angeles:20270228T160000
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19e07-2040-9abc-ca10-e5dace15a2db@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, February 28\, 2027 at 2 pm\n\nLocation: Academy Museu
@@ -2647,7 +2590,7 @@ BEGIN:VEVENT
 SUMMARY:The Eel
 DTSTART;TZID=America/Los_Angeles:20270228T183000
 DTEND;TZID=America/Los_Angeles:20270228T211500
-DTSTAMP:20261221T173814Z
+DTSTAMP:20261222T153623Z
 UID:01a19f08-fd75-89ae-de19-7fdcd8ed0ceb@academymuseum.org
 CATEGORIES:Screenings
 DESCRIPTION:Sunday\, February 28\, 2027 at 6:30 pm\n\nLocation: Academy Mu
